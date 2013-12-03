@@ -1,0 +1,1 @@
+![Windup Logo](images/embedded.png)
