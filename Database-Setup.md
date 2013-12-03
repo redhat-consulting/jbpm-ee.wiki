@@ -1,1 +1,1 @@
-![Windup Logo](images/embedded.png)
+![Windup Logo](images/embedded.jpg)
