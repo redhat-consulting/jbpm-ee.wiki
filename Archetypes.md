@@ -45,7 +45,7 @@ In order to deploy the archetypes, please make sure to complete these prerequisi
     * issue a **mvn clean install** on the application, this will create an ear file called **embeddedApp.ear** in embeddedApp-ear/target.
     * deploy this application to JBoss AS 7/EAP 6
 
-##Colocated and Remote-Standalone##
+##Collocated and Remote-Standalone##
 
 * If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
     * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
