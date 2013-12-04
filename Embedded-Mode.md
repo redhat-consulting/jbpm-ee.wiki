@@ -61,8 +61,8 @@ private RuleServiceLocal ruleService;
     | |____pom.xml
     |____pom.xml
     </pre>
-    * issue a **mvn clean install** on the application, this will create an ear file called **embeddedApp.ear** in embeddedApp-ear/target.
-    * deploy the *.xml files in the resources to JBoss AS 7/EAP 6
-    * deploy this application to JBoss AS 7/EAP 6
+    * Issue a **mvn clean install** on the application, this will create an ear file called **embeddedApp.ear** in embeddedApp-ear/target.
+    * Deploy the *.xml files in the resources to JBoss AS 7/EAP 6
+    * Deploy this application to JBoss AS 7/EAP 6
 
 
