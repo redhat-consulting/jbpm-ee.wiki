@@ -1,9 +1,6 @@
-##Integration Patterns##
+To begin, please install and configure a database.
+    * Read: [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
 
-The following patterns can be used when integrating jBPM-EE with your application.  With each of these patterns, the methods available remain consistent.  Whether the jBPM services are embedded, collocated, or remote, the team can quickly get started without having to learn new APIs or develop new techniques for integration.  This decreases the development cycles to development team and promotes more consistent and repeatable design and implementations.
-
-
-### Embedded Mode
 jBPM-EE can be embedded with your application as a single deployable by leveraging Enterprise Archives (EAR) format.  This approach is preferred when integrating with jBPM.  When leveraging this approach, your application can take advantage of `@EJB` and `@Inject` annotations to integrate the jBPM services into your application!
 
 [[images/deployment-architecture/embedded.png|height=400px|align=center]]
