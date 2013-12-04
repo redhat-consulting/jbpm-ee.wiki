@@ -55,7 +55,7 @@ private WorkItemServiceRemote workItemService;
 @EJB(lookup = "java:global/jbpm-ee-services/WorkItemServiceBean!org.jbpm.ee.services.ejb.remote.WorkItemServiceRemote")
 private WorkItemServiceRemote workItemService;
 
-@EJB(lookup = "java:global/customer-application-local/jbpm-ee-services/RuleServiceBean!org.jbpm.ee.services.ejb.remote.RuleServiceRemote")
+@EJB(lookup = "java:global/jbpm-ee-services/RuleServiceBean!org.jbpm.ee.services.ejb.remote.RuleServiceRemote")
 private RuleServiceRemote ruleServiceRemote;
 ```
 
