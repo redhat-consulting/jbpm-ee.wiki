@@ -37,6 +37,8 @@ By default, jBPM-EE is configured to:
      * `org.quartz.dataSource.jbpmDS.jndiURL=jdbc/jbpm-timers-xa`
   * Non-XA JNDI: jdbc/jbpm-timers-non-xa
      * `org.quartz.dataSource.jbpmDSNoTx.jndiURL=jdbc/jbpm-timers-non-xa`
+* jBPM-EE is preconfigured to support clustering
+  * `org.quartz.jobStore.isClustered = true`
 
 http://quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson11
 
