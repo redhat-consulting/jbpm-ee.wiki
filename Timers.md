@@ -24,4 +24,14 @@ By default, jBPM-EE is configured to:
 
 [[images/timers/timers-executing.png|height=350px|align=center]]
 
+
+
+### Quartz Setting Details
+* jBPM leverages Quartz 1.8.x
+* jBPM-EE is preconfigured to take advantage of JobStoreCMT for coordinated JTA transactions
+  * `org.quartz.jobStore.class = org.quartz.impl.jdbcjobstore.JobStoreCMT`
+
+
+http://quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson11
+
 		
