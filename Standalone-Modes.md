@@ -1,5 +1,3 @@
-To begin, please install and configure a database. Read [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
-
 ### Collocated-Standalone Mode
 jBPM-EE can also be collocated within the same Java EE Application Server, but not deployed with your application.  This approach may be leveraged if there are several applications within the same server that need to share jBPM services, but are not able to be deployed together within the same Enterprise Archive (EAR).  Because the jBPM-EE Service WAR is a separate deployable from your Custom Application, Local EJBs are not possible since the application reside within separate classloaders.  Therefore, jBPM-EE leverages Remote @EJB 3.1.  
 
@@ -58,7 +56,7 @@ WorkItemService workItemService = SoapClientFactory.getWorkItemService(WORK_ITEM
 RuleService ruleService = SoapClientFactory.getRuleService(RULE_SERVICE_URL);
 ```
 
-###Create and Artifact Based on the Collocated and Remote-Standalone Archetype###
+###Create a Project with Standalone Maven Archetype###
 
 The following section guides you through creating a custom project that provides the default structure and dependencies for creating a new application that conforms to the collocated and remote standalone modes. We accomplish this project templating by using Maven Archetypes. Read [Maven Archetype](http://maven.apache.org/guides/introduction/introduction-to-archetypes.html)
 
@@ -103,3 +101,5 @@ The following section guides you through creating a custom project that provides
     * Issue a **mvn clean install** on the application, this will create a war file called **remoteApp.war** in remoteApp/target
     * Deploy the *.xml files in the resources to JBoss AS 7/EAP 6
     * Deploy this application to JBoss AS 7/EAP 6
+
+To begin, please install and configure a database. Read [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
