@@ -1,3 +1,5 @@
+To begin, please install and configure a database. Read [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
+
 ### Collocated-Standalone Mode
 jBPM-EE can also be collocated within the same Java EE Application Server, but not deployed with your application.  This approach may be leveraged if there are several applications within the same server that need to share jBPM services, but are not able to be deployed together within the same Enterprise Archive (EAR).  Because the jBPM-EE Service WAR is a separate deployable from your Custom Application, Local EJBs are not possible since the application reside within separate classloaders.  Therefore, jBPM-EE leverages Remote @EJB 3.1.  
 
