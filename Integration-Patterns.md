@@ -71,10 +71,17 @@ jBPM-EE also supports remote execution between **separate servers**.  Just like 
 * SOAP and Rest [do not support distributed transactions](http://en.wikipedia.org/wiki/Distributed_transaction), while Remote EJBs do.  Therefore, if you need your application to participate in the same transaction as the workflow you are interacting with, it is recommended to use the Remote EJB interface.
 * Calling the jBPM-EE services from Java, but still want to use REST or SOAP?  jBPM-EE provides Java clients that communicate over these protocols.  
 ```java
+//REST
 ProcessService processService = RestClientFactory.getProcessService(REST_URL);
 TaskService taskService = RestClientFactory.getTaskService(REST_URL);
 WorkItemService workItemService = RestClientFactory.getWorkItemService(REST_URL);
 RuleService ruleService = RestClientFactory.getRuleService(REST_URL);
+
+//SOAP
+ProcessService processService = SoapClientFactory.getProcessService(PROCESS_SERVICE_URL);
+TaskService taskService = SoapClientFactory.getTaskService(TASK_SERVICE_URL);
+WorkItemService workItemService = SoapClientFactory.getWorkItemService(WORK_ITEM_SERVICE_URL);
+RuleService ruleService = SoapClientFactory.getRuleService(RULE_SERVICE_URL);
 ```
 
 
