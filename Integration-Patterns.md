@@ -39,7 +39,25 @@ jBPM-EE can also be collocated within the same Java EE Application Server, but n
   * This ensures that the jBPM-EE services are executed within a transaction.
   * As long as your application starts and leverages JTA transactions, the jBPM-EE Services will coordinate their transactions with your existing JTA transaction.
 * Leveraging embedded mode allows the developers to easily inject the jBPM-EE services as Local EJBs by leveraging the `@EJB` and `@Inject` annotations.
+```java
+@EJB(lookup = "java:global/jbpm-ee-services/AsyncCommandExecutorBean!org.jbpm.ee.services.ejb.remote.AsyncCommandExecutorRemote")
+private AsyncCommandExecutorRemote asyncCommandExecutorService;
+	
+@EJB(lookup = "java:global/jbpm-ee-services/ProcessServiceBean!org.jbpm.ee.services.ejb.remote.ProcessServiceRemote")
+private ProcessServiceRemote processService;
+	
+@EJB(lookup = "java:global/jbpm-ee-services/TaskServiceBean!org.jbpm.ee.services.ejb.remote.TaskServiceRemote")
+private TaskServiceRemote taskService;
 
+@EJB(lookup = "java:global/jbpm-ee-services/WorkItemServiceBean!org.jbpm.ee.services.ejb.remote.WorkItemServiceRemote")
+private WorkItemServiceRemote workItemService;
+
+@EJB(lookup = "java:global/jbpm-ee-services/WorkItemServiceBean!org.jbpm.ee.services.ejb.remote.WorkItemServiceRemote")
+private WorkItemServiceRemote workItemService;
+
+@EJB(lookup = "java:global/customer-application-local/jbpm-ee-services/RuleServiceBean!org.jbpm.ee.services.ejb.remote.RuleServiceRemote")
+private RuleServiceRemote ruleServiceRemote;
+```
 
 
 ### Remote-Standalone Mode
