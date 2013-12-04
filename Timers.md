@@ -1,5 +1,5 @@
 ### Timers Scheduling
-[[images/timers/timers-scheduling.png|height=400px]]
+[[images/timers/timers-scheduling.png|height=400px|align=center]]
 ![Timers Scheduling](images/timers/timers-scheduling.png|height=200px)
 
 ### Timers Executing
