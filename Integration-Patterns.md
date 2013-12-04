@@ -16,4 +16,4 @@ jBPM-EE can be embedded with your application as a single deployable by leveragi
 [[images/deployment-architecture/collocated.png|height=400px|align=center]]
 
 ### Remote-Standalone Mode
-[[images/deployment-architecture/remote.png|height=400px|align=center]]
+[[images/deployment-architecture/remote.png|height=350px|align=center]]
