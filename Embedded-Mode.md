@@ -1,4 +1,5 @@
-To begin, please install and configure a database. Read [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
+To begin, please install and configure a database. 
+* Read [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
 
 jBPM-EE can be embedded with your application as a single deployable by leveraging Enterprise Archives (EAR) format.  This approach is preferred when integrating with jBPM.  When leveraging this approach, your application can take advantage of `@EJB` and `@Inject` annotations to integrate the jBPM services into your application!
 
@@ -24,7 +25,7 @@ private WorkItemServiceLocal workItemService;
 private RuleServiceLocal ruleService;
 ```
 
-###Create an Artifact Based on the Embedded Archetype###
+###Creating an Application with the Embedded Maven Archetype
 * Create a project based on a the maven archetype **jbpm-ee-embedded-archetype**, by typing
     <pre>
     mvn archetype:generate \
