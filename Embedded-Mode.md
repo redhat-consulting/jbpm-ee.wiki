@@ -25,6 +25,7 @@ private WorkItemServiceLocal workItemService;
 private RuleServiceLocal ruleService;
 ```
 
+###Create an Artifact Based on the Embedded Archetype###
 * Create a project based on a the maven archetype **jbpm-ee-embedded-archetype**, by typing
     <pre>
     mvn archetype:generate \
