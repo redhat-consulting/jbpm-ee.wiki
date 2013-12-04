@@ -1,1 +1,5 @@
-Documentation on supported databases.
+jBPM-EE project is intended to promote enterprise setups.  jBPM leverages several sub-systems to work properly: two databases (jBPM Quartz and jBPM) as well as JMS.  Because all three of these resources need to be coordinated from a transactional perspective, jBPM-EE leverages Container Managed Transactions (CMT) provided by Java EE Application Servers (including JBoss and Websphere). 
+
+In order to participate in Container Managed Transactions, the database must support two phase commits.  This ensures that the writes / commits from one resource (say JMS) and another resources (like the Quartz Timers) are coordinated.  If one write fails, all writes / commits roll back.  If all succeed, the commit succeeds.
+
+The following databases provide 2 phase commit support: Oracle (10G, 11G), DB2 (v7.x), MySQL (5.5+), and MS SQL Server (2007+), Postgres.  
