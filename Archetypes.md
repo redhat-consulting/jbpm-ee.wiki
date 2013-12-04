@@ -1,4 +1,4 @@
-In order to successfully deploy the archetypes, please make sure to successfully complete these prerequisites.
+In order to deploy the archetypes, please make sure to complete these prerequisites.
 
 Install MySQL or another supported database server with 2 phase commit support (Oracle DB 10/11g, DB2 v7.x, Mysql 5.5+, and MS SQL Server 2007 are supported out of the box) on your workstation.
 
