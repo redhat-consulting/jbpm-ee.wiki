@@ -20,6 +20,7 @@ By default, jBPM-EE is configured to:
 
 
 ### Timers Executing
+
 [[images/timers/timers-executing.png|height=350px|align=center]]
 
 		
