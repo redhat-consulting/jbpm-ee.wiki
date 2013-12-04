@@ -35,7 +35,8 @@ By default, jBPM-EE is configured to:
 * jBPM-EE requires two datasources be provided for Quartz: an XA and non-XA datasource, registered to:
   * XA JNDI: jdbc/jbpm-timers-xa
      * `org.quartz.dataSource.jbpmDS.jndiURL=jdbc/jbpm-timers-xa`
-  * Non-XA JNDI: `org.quartz.dataSource.jbpmDSNoTx.jndiURL=jdbc/jbpm-timers-non-xa`
+  * Non-XA JNDI: jdbc/jbpm-timers-non-xa
+     * `org.quartz.dataSource.jbpmDSNoTx.jndiURL=jdbc/jbpm-timers-non-xa`
 
 http://quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson11
 
