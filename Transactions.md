@@ -10,5 +10,5 @@ Discussion of transaction scope between REST, Soap, JMS, and EJB.
 [[images/transactions/process1.png|align=center]]
 [[images/transactions/process2.png|align=center]]
 [[images/transactions/process3.png|align=center]]
-[[images/transactions/tx3.png|align=center]]
-[[images/transactions/tx4.png|align=center]]
+[[images/transactions/tx3.png|height=100px|align=center]]
+[[images/transactions/tx4.png|height=100px|align=center]]
