@@ -43,6 +43,7 @@ In order to deploy the archetypes, please make sure to complete these prerequisi
     |____pom.xml
     </pre>
     * issue a **mvn clean install** on the application, this will create an ear file called **embeddedApp.ear** in embeddedApp-ear/target.
+    * deploy the *.xml files in the resources to JBoss AS 7/EAP 6
     * deploy this application to JBoss AS 7/EAP 6
 
 ##Collocated and Remote-Standalone##
@@ -85,5 +86,6 @@ In order to deploy the archetypes, please make sure to complete these prerequisi
     </pre>
 
     * issue a **mvn clean install** on the application, this will create a war file called **remoteApp.war** in remoteApp/target
+    * deploy the *.xml files in the resources to JBoss AS 7/EAP 6
     * deploy this application to JBoss AS 7/EAP 6
 
