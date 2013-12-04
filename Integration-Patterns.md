@@ -1,7 +1,3 @@
-{{{ blue-modern
-  alice->bob: Test
-  bob->alice: Test response
-}}}
 
 ### Embedded Mode
 [[images/deployment-architecture/embedded.png|height=400px|align=center|alt=Embedded Mode]]
