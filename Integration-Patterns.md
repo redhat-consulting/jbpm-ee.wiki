@@ -3,12 +3,13 @@ The following patterns can be used when integrating jBPM-EE with your applicatio
 
 
 ### Embedded Mode
-jBPM-EE can be embedded with your application as a single deployable by leveraging Enterprise Archives (EAR) format.  This approach is preferred when integrating with jBPM.  
+jBPM-EE can be embedded with your application as a single deployable by leveraging Enterprise Archives (EAR) format.  This approach is preferred when integrating with jBPM.  When leveraging this approach, your application can take advantage of `@EJB` and `@Inject` annotations to integrate the jBPM services into your application!
 
 [[images/deployment-architecture/embedded.png|height=400px|align=center]]
 
 **Why is embedded mode the preferred method of integration?**
-> Because the jBPM-EE services are contained within the same deployable as your application, this approach does not require Java serialization, which makes it extremely fast.
+> * Because the jBPM-EE services are contained within the same deployable as your application, this approach does not require Java serialization, which makes it extremely fast.
+
 
 
 
