@@ -5,32 +5,7 @@ In order to deploy the archetypes, please make sure to complete these prerequisi
 * Determine your appropriate jBPM-EE Setup.  
     * Read: https://github.com/redhat-consulting/jbpm-ee/wiki/Integration-Patterns
 
-* If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
-    * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
-      * jbpm-ee-services/jbpm-ee-services-mysql
-    * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing **mvn archetype:generate** and following the directions, then choosing the **jbpm-ee-remote-archetype** from the list of available ones. This will create a directory structure similar to
-<pre>
-    remoteApp/
-    |____
-    | |____custom-application-remote
-    | | |____pom.xml
-    | | |____src
-    | | | |____main
-    | | | | |____java
-    | | | | | |____my
-    | | | | | | |____test
-    | | | | | | | |____BaseEJBTest.java
-    | | | | | | | |____BaseTest.java
-    | | | | | | | |____EJBRemoteTest.java
-    | | | | | | | |____exception
-    | | | | | | | | |____TestRuntimeException.java
-    | | | | | | | |____RestTest.java
-    | | | | | | | |____SoapTest.java
-    | |____pom.xml
-</pre>
-    * issue a **mvn clean install** on the application, this will create a war file called **custom-application-remote.war** in custom-application-remote/target
-    * deploy this application to JBoss AS 7/EAP 6
-
+##Embedded##
 * If you are running "embedded", create a project based on a the maven archetype **jbpm-ee-embedded-archetype**, by typing
     <pre>
     mvn archetype:generate \
@@ -45,8 +20,12 @@ In order to deploy the archetypes, please make sure to complete these prerequisi
     *  This will create a directory structure similar to
 <pre>
 embeddedApp/
-|____custom-application-local
+|____embeddedApp
 | |____pom.xml
+| |____resources
+| | |____jbpm-ee-ds.xml
+| | |____jbpm-ee-jms.xml
+| | |____jbpm-ee-timer-ds.xml
 | |____src
 | | |____main
 | | | |____java
@@ -58,9 +37,42 @@ embeddedApp/
 | | | | | | | |____EJBLocalTest.java
 | | | | | | | |____exception
 | | | | | | | | |____TestRuntimeException.java
-|____custom-application-local-ear
+|____embeddedApp-ear
 | |____pom.xml
 |____pom.xml
 </pre>
-    * issue a **mvn clean install** on the application, this will create an ear file called **custom-application-local.ear** in custom-application-local-ear/target.
+    * issue a **mvn clean install** on the application, this will create an ear file called **embeddedApp.ear** in embeddedApp-ear/target.
     * deploy this application to JBoss AS 7/EAP 6
+
+##Collocated##
+
+* If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
+    * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
+      * jbpm-ee-services/jbpm-ee-services-mysql
+    * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing **mvn archetype:generate** and following the directions, then choosing the **jbpm-ee-remote-archetype** from the list of available ones. This will create a directory structure similar to
+<pre>
+remoteApp/
+|____pom.xml
+|____remoteApp
+| |____pom.xml
+| |____resources
+| | |____jbpm-ee-ds.xml
+| | |____jbpm-ee-jms.xml
+| | |____jbpm-ee-timer-ds.xml
+| |____src
+| | |____main
+| | | |____java
+| | | | |____com
+| | | | | |____mycompany
+| | | | | | |____app
+| | | | | | | |____BaseEJBTest.java
+| | | | | | | |____BaseTest.java
+| | | | | | | |____EJBRemoteTest.java
+| | | | | | | |____exception
+| | | | | | | | |____TestRuntimeException.java
+| | | | | | | |____RestTest.java
+| | | | | | | |____SoapTest.java
+</pre>
+    * issue a **mvn clean install** on the application, this will create a war file called **remoteApp.war** in remoteApp/target
+    * deploy this application to JBoss AS 7/EAP 6
+
