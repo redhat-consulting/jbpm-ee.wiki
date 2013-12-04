@@ -23,6 +23,10 @@ private RuleServiceLocal ruleService;
 ```
 
 ###Creating an Application with the Embedded Maven Archetype
+The following bla bla
+
+[Maven Archetype](http://maven.apache.org/guides/introduction/introduction-to-archetypes.html)
+
 To begin, please install and configure a database. 
 * Read [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
 
