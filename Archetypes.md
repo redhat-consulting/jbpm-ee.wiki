@@ -1,0 +1,1 @@
+Discussion of the archetypes and how to leverage them to create jBPM-EE projects.
