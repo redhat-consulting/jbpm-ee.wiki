@@ -2,7 +2,11 @@ Timers in jBPM are handled via Quartz.  When a process moves to a Timer node, th
 
 
 ### Timers Scheduling
-The Workflow Processes move to a Timer node.  At that point, a reference to the process and timer execution settings are persisted via the Quartz service to the Quartz database.
+The Workflow Processes move to a Timer node.  At that point, a reference to the process and timer execution settings are persisted via the Quartz service to the Quartz database and in parallel the process is removed from memory and the process state (including variables) are persisted to the jBPM database.  
+
+jBPM-EE is configured to: 
+* Coordinates the jBPM Process / jBPM Quartz writes to a single transaction
+
 [[images/timers/timers-scheduling.png|height=350px|align=center]]
 
 
