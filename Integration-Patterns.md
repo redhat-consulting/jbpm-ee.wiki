@@ -24,6 +24,9 @@ private TaskServiceLocal taskService;
 
 @EJB
 private WorkItemServiceLocal workItemService;
+
+@EJB
+private RuleServiceLocal ruleService;
 ```
 
 
