@@ -1,1 +1,1 @@
-Discussion of the required dependencies per client type. 
+Discussion of the required maven dependencies per client type. 
