@@ -4,5 +4,5 @@
 ## Collocated-Standalone Mode
 ![Collocated Setup](images/colocated.png)
 
-## Standalone Mode
+## Remote-Standalone Mode
 ![Standalone](images/external.png)
