@@ -11,6 +11,7 @@ jBPM-EE can be embedded with your application as a single deployable by leveragi
 * Because the jBPM-EE services are contained within the same deployable as your application, this approach does not require Java serialization, which makes it the fastest approach.
 * The jBPM-EE services all leverage `@Required` [EJB Transaction annotations](http://docs.oracle.com/javaee/6/api/javax/ejb/TransactionAttributeType.html).
   * This ensures that the jBPM-EE services are executed within a transaction.
+  * As long as your application starts and leverages JTA transactions, the jBPM-EE Services will coordinate their transactions with your existing JTA transaction.
 * Leveraging embedded mode allows the developers to easily inject the jBPM-EE services as Local EJBs by leveraging the `@EJB` and `@Inject` annotations.
 ```java
 @EJB
@@ -31,6 +32,15 @@ private RuleServiceLocal ruleService;
 jBPM-EE can also be collocated within the same Java EE Application Server, but not deployed with your application.  This approach may be leveraged if there are several applications within the same server that need to share jBPM services, but are not able to be deployed together within the same Enterprise Archive (EAR).  Because the jBPM-EE Service WAR is a separate deployable from your Custom Application, Local EJBs are not possible since the application reside within separate classloaders.  Therefore, jBPM-EE leverages Remote @EJB 3.1.  
 
 [[images/deployment-architecture/collocated.png|height=400px|align=center]]
+
+**Why is collocated-standalone mode the next-best method of integration?**
+* Because the jBPM-EE services are contained within the same server, there is no network-latency between the Custom Application and the jBPM Services. 
+* The jBPM-EE services all leverage `@Required` [EJB Transaction annotations](http://docs.oracle.com/javaee/6/api/javax/ejb/TransactionAttributeType.html).
+  * This ensures that the jBPM-EE services are executed within a transaction.
+  * As long as your application starts and leverages JTA transactions, the jBPM-EE Services will coordinate their transactions with your existing JTA transaction.
+* Leveraging embedded mode allows the developers to easily inject the jBPM-EE services as Local EJBs by leveraging the `@EJB` and `@Inject` annotations.
+
+
 
 ### Remote-Standalone Mode
 [[images/deployment-architecture/remote.png|height=350px|align=center]]
