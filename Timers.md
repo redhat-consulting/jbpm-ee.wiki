@@ -40,6 +40,7 @@ By default, jBPM-EE is configured to:
 * jBPM-EE is preconfigured to support clustering
   * `org.quartz.jobStore.isClustered = true`
 
-http://quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson11
+For more details on Quartz, see: 
+* http://quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson11
 
 		
