@@ -28,6 +28,8 @@ private RuleServiceLocal ruleService;
 
 
 ### Collocated-Standalone Mode
+jBPM-EE can also be collocated within the same Java EE Application Server, but not deployed with your application.  This approach may be leveraged if there are several applications within the same server that need to share jBPM services, but are not able to be deployed together within the same EAR.
+
 [[images/deployment-architecture/collocated.png|height=400px|align=center]]
 
 ### Remote-Standalone Mode
