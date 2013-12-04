@@ -49,7 +49,16 @@ embeddedApp/
 * If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
     * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
       * jbpm-ee-services/jbpm-ee-services-mysql
-    * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing **mvn archetype:generate** and following the directions, then choosing the **jbpm-ee-remote-archetype** from the list of available ones. This will create a directory structure similar to
+    * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing 
+
+<pre>
+mvn archetype:generate \
+-DgroupId=com.mycompany.app \
+-DartifactId=remoteApp \
+-DarchetypeArtifactId=jbpm-ee-remote-archetype \
+-DarchetypeGroupId=org.jbpm.jbpm-ee \
+</pre>
+ This will create a directory structure similar to
 <pre>
 remoteApp/
 |____pom.xml
