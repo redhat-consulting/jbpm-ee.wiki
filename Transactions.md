@@ -1,10 +1,10 @@
 Discussion of transaction scope between REST, Soap, JMS, and EJB.
 
-## Embedded Mode
+## Distributed Transactions with Local and Remote EJBs
 
 [[images/transactions/tx1.png|height=400px|align=center]]
 
-## Remote Mode
+## Transactions with SOAP and RESTful Interface
 
 [[images/transactions/tx2.png|height=400px|align=center]]
 [[images/transactions/process1.png|align=center]]
