@@ -2,6 +2,11 @@
 jBPM-EE can be embedded with your application as a single deployable by leveraging Enterprise Archives (EAR) format.
 [[images/deployment-architecture/embedded.png|height=400px|align=center]]
 
+** Benefits
+* List Item
+
+
+
 ### Collocated-Standalone Mode
 [[images/deployment-architecture/collocated.png|height=400px|align=center]]
 
