@@ -1,0 +1,1 @@
+Discussion of transaction scope between REST, Soap, JMS, and EJB.
