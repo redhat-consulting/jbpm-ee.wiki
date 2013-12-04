@@ -25,7 +25,7 @@ private WorkItemServiceLocal workItemService;
 @EJB
 private RuleServiceLocal ruleService;
 ```
-
+To generate this project you can use the [jbpm-ee-embedded-archetype](https://github.com/redhat-consulting/jbpm-ee/wiki/Archetypes#embedded).
 
 
 ### Collocated-Standalone Mode
@@ -86,4 +86,4 @@ WorkItemService workItemService = SoapClientFactory.getWorkItemService(WORK_ITEM
 RuleService ruleService = SoapClientFactory.getRuleService(RULE_SERVICE_URL);
 ```
 
-
+To generate this project you can use the [jbpm-ee-remote-archetype](https://github.com/redhat-consulting/jbpm-ee/wiki/Archetypes#collocated-and-remote-standalone).
