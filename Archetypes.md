@@ -39,7 +39,7 @@ Install MySQL or another supported database server with 2 phase commit support (
     | | | | | | | |____SoapTest.java
     | |____pom.xml
 </pre>
-    * issue a **maven clean install** on the application, this will create a war file called **custom-application-remote.war**
+    * issue a **mvn clean install** on the application, this will create a war file called **custom-application-remote.war**
     * deploy this application to JBoss AS 7/EAP 6
 
 * If you are running "embedded", create a project based on a the maven archetype **jbpm-ee-embedded-archetype**, by typing
@@ -52,7 +52,7 @@ Install MySQL or another supported database server with 2 phase commit support (
     -DdbType=mysql
     </pre>
     * Please change the groupId and artifactId parameters to your desired name
-    * Please note that if the dbType parameter is not provided, it defaults to mysql and the possible values for designating your database's vendor are mysql, oracle, db2, and sqlserver. 
+    * Please note that if the dbType parameter is not provided, its value defaults to mysql, other possible values for designating your database's vendor are oracle, db2, and sqlserver at this time. 
 
     *  This will create a directory structure similar to
 <pre>
@@ -74,5 +74,5 @@ embeddedApp/
 | |____pom.xml
 |____pom.xml
 </pre>
-    * issue a **maven clean install** on the application, this will create an ear file called **custom-application-local.ear**
+    * issue a **mvn clean install** on the application, this will create an ear file called **custom-application-local.ear**
     * deploy this application to JBoss AS 7/EAP 6
