@@ -8,8 +8,8 @@ jBPM-EE can be embedded with your application as a single deployable by leveragi
 [[images/deployment-architecture/embedded.png|height=400px|align=center]]
 
 **Why is embedded mode the preferred method of integration?**
-> * Because the jBPM-EE services are contained within the same deployable as your application, this approach does not require Java serialization, which makes it extremely fast.
-
+* Because the jBPM-EE services are contained within the same deployable as your application, this approach does not require Java serialization, which makes it extremely fast.
+* Leveraging embedded mode allows the developers to easily inject the jBPM-EE services as Local EJBs by leveraging the `@EJB` and `@Inject` annotations.
 
 
 
