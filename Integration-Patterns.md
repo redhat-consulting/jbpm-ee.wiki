@@ -1,8 +1,8 @@
 ## Embedded Mode
-![Embedded](images/embedded.png)
+[[images/deployment-architecture/embedded.png|height=400px|align=center|alt=Embedded Mode]]
 
 ## Collocated-Standalone Mode
-![Collocated Setup](images/colocated.png)
+[[images/deployment-architecture/collocated.png|height=400px|align=center|alt=Collocated-Standalone Mode]]
 
 ## Remote-Standalone Mode
-![Standalone](images/external.png)
+[[images/deployment-architecture/external.png|height=400px|align=center|alt=Remote-Standalone Mode]]
