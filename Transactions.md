@@ -4,7 +4,7 @@ Discussion of transaction scope between REST, Soap, JMS, and EJB.
 
 [[images/transactions/tx1.png|height=400px|align=center]]
 
-## Standalone Mode - Web Services
+## Remote Mode
 
 [[images/transactions/tx2.png|height=400px|align=center]]
 [[images/transactions/process1.png|align=center]]
