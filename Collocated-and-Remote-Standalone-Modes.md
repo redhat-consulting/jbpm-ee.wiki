@@ -97,6 +97,6 @@ RuleService ruleService = SoapClientFactory.getRuleService(RULE_SERVICE_URL);
     | | | | | | | |____SoapTest.java
     </pre>
 
-    * issue a **mvn clean install** on the application, this will create a war file called **remoteApp.war** in remoteApp/target
-    * deploy the *.xml files in the resources to JBoss AS 7/EAP 6
-    * deploy this application to JBoss AS 7/EAP 6
+    * Issue a **mvn clean install** on the application, this will create a war file called **remoteApp.war** in remoteApp/target
+    * Deploy the *.xml files in the resources to JBoss AS 7/EAP 6
+    * Deploy this application to JBoss AS 7/EAP 6
