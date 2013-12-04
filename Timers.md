@@ -17,7 +17,7 @@ A global Quartz service continuously queries the jBPM Quartz tables.  The follow
 
 
 ### Timers Executing
-When Quartz queries the jBPM Quartz tables and timers are "due" to be executed, the Quartz service passes the execution off to a pool of processor threads.  
+When Quartz queries the jBPM Quartz tables and timers are "due" to be executed, the Quartz service passes the execution off to a pool of processor threads.
 
 By default, jBPM-EE is configured to: 
 * Leverage 25 timer execution threads per cluster node
@@ -25,6 +25,12 @@ By default, jBPM-EE is configured to:
 [[images/timers/timers-executing.png|height=350px|align=center]]
 
 
+### Frequently Asked Questions
+* How does jBPM provide failover of Timer jobs?
+  * jBPM leverages Quartz, which has persisted job failover out of the box.
+* How does jBPM provide load balancing of Timer jobs?
+  * jBPM leverages Quartz, which automatically load balances jobs out of the box.
+  * If a process is started on Cluster Node 1 and moves to a timer node, the process is persisted, and the timer job is passed to Quartz.  Quartz may execute that timer job on any of the Cluster Nodes when the job is ready to fire.
 
 ### Quartz Setting Details
 * jBPM leverages Quartz 1.8.x
@@ -42,5 +48,3 @@ By default, jBPM-EE is configured to:
 
 For more details on Quartz, see: 
 * http://quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson11
-
-		
