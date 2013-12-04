@@ -1,4 +1,5 @@
 In order to successfully deploy the archetypes, please make sure to successfully complete these prerequisites.
+
 Install MySQL or another supported database server with 2 phase commit support (Oracle DB 10/11g, DB2 v7.x, Mysql 5.5+, and MS SQL Server 2007 are supported out of the box) on your workstation.
 
 * Create two database schemas for jBPM: jbpm & jbpm-timers
@@ -18,3 +19,25 @@ Install MySQL or another supported database server with 2 phase commit support (
 * If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
     * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
       * jbpm-ee-services/jbpm-ee-services-mysql
+    * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing **mvn archetype:generate** and followign the directions, then choosing the **jbpm-ee-remote-archetype** from the list of available ones. This will create a directory structure similar to
+<pre>
+    remoteApp/
+    |____
+    | |____custom-application-remote
+    | | |____pom.xml
+    | | |____src
+    | | | |____main
+    | | | | |____java
+    | | | | | |____my
+    | | | | | | |____test
+    | | | | | | | |____BaseEJBTest.java
+    | | | | | | | |____BaseTest.java
+    | | | | | | | |____EJBRemoteTest.java
+    | | | | | | | |____exception
+    | | | | | | | | |____TestRuntimeException.java
+    | | | | | | | |____RestTest.java
+    | | | | | | | |____SoapTest.java
+    | |____pom.xml
+</pre>
+    * issue a **maven clean install** on the application, this will create a war file called **custom-application-remote.war**
+    * deploy this application to JBoss AS 7/EAP 6
