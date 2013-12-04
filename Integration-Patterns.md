@@ -13,7 +13,7 @@ jBPM-EE can be embedded with your application as a single deployable by leveragi
   * This ensures that the jBPM-EE services are executed within a transaction.
 * Leveraging embedded mode allows the developers to easily inject the jBPM-EE services as Local EJBs by leveraging the `@EJB` and `@Inject` annotations.
 ```java
-@EJB
+`@EJB
 private AsyncCommandExecutorLocal asyncCommandExecutorService;
 @EJB
 private ProcessServiceLocal processService;
