@@ -1,5 +1,5 @@
+![Collocated Setup](images/colocated.png)
 
-Testing 123
-![Database](images/embedded.png)
+![Embedded](images/embedded.png)
 
-![Database](images/external.png)
+![Standalone](images/external.png)
