@@ -4,16 +4,18 @@ Timers in jBPM are handled via Quartz.  When a process moves to a Timer node, th
 ### Timers Scheduling
 The Workflow Processes move to a Timer node.  At that point, a reference to the process and timer execution settings are persisted via the Quartz service to the Quartz database and in parallel the process is removed from memory and the process state (including variables) are persisted to the jBPM database.  
 
-jBPM-EE is configured to: 
+By defaut, jBPM-EE is configured to: 
 * Coordinates the jBPM Process / jBPM Quartz writes to a single transaction
 
 [[images/timers/timers-scheduling.png|height=350px|align=center]]
 
 
 ### Timers Waiting
-jBPM then "dehydrates" the process to the database.  That is, the process is removed from memory and the process state (including variables) are persisted to the jBPM database.  At the same time, and coordinated within a single transaction using XA coordination), jBPM writes a record to the jBPM Quartz database.
+A global Quartz service continuously queries the jBPM Quartz tables, and when timers are ready to be executed, the Quartz service passes the execution off to a pool of processor threads.  
 
-A global Quartz service continuously queries the jBPM Quartz tables, and when timers are ready to be executed, the Quartz service passes the execution off to a pool of processor threads.  By default, jBPM-EE is setup to leverage 25 timer threads per cluster node.
+By defaut, jBPM-EE is configured to: 
+* Leverage 25 timer execution threads per cluster node
+
 [[images/timers/timers-waiting.png|height=300px|align=center]]
 
 
