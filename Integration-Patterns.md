@@ -66,4 +66,6 @@ jBPM-EE also supports remote execution between **separate servers**.  Just like 
 
 [[images/deployment-architecture/remote.png|height=350px|align=center]]
 
-When should you leverage remote-standalone mode, and what are your trade offs with the different protocols?
+**When should you leverage remote-standalone mode, and what are your trade offs with the different protocols?**
+* Because the jBPM-EE services are deployed on a separate cluster than the Custom Application deployment, it allows independent scaling of the tiers.
+* Because SOAP and REST are supported, integration with 
