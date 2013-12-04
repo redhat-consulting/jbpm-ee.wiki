@@ -19,7 +19,7 @@ Install MySQL or another supported database server with 2 phase commit support (
 * If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
     * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
       * jbpm-ee-services/jbpm-ee-services-mysql
-    * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing **mvn archetype:generate** and followign the directions, then choosing the **jbpm-ee-remote-archetype** from the list of available ones. This will create a directory structure similar to
+    * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing **mvn archetype:generate** and following the directions, then choosing the **jbpm-ee-remote-archetype** from the list of available ones. This will create a directory structure similar to
 <pre>
     remoteApp/
     |____
@@ -40,4 +40,39 @@ Install MySQL or another supported database server with 2 phase commit support (
     | |____pom.xml
 </pre>
     * issue a **maven clean install** on the application, this will create a war file called **custom-application-remote.war**
+    * deploy this application to JBoss AS 7/EAP 6
+
+* If you are running "embedded", create a project based on a the maven archetype **jbpm-ee-embedded-archetype**, by typing
+    <pre>
+    mvn archetype:generate \
+    -DgroupId=com.mycompany.app \
+    -DartifactId=embeddedApp \
+    -DarchetypeArtifactId=jbpm-ee-embedded-archetype \
+    -DarchetypeGroupId=org.jbpm.jbpm-ee \
+    -DdbType=mysql
+    </pre>
+    * Please change the groupId and artifactId parameters to your desired name
+    * Please note that if the dbType parameter is not provided, it defaults to mysql and the possible values for designating your database's vendor are mysql, oracle, db2, and sqlserver. 
+
+    *  This will create a directory structure similar to
+<pre>
+embeddedApp/
+|____custom-application-local
+| |____pom.xml
+| |____src
+| | |____main
+| | | |____java
+| | | | |____com
+| | | | | |____mycompany
+| | | | | | |____app
+| | | | | | | |____BaseEJBTest.java
+| | | | | | | |____BaseTest.java
+| | | | | | | |____EJBLocalTest.java
+| | | | | | | |____exception
+| | | | | | | | |____TestRuntimeException.java
+|____custom-application-local-ear
+| |____pom.xml
+|____pom.xml
+</pre>
+    * issue a **maven clean install** on the application, this will create an ear file called **custom-application-local.ear**
     * deploy this application to JBoss AS 7/EAP 6
