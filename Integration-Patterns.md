@@ -60,7 +60,6 @@ private WorkItemServiceRemote workItemService;
 private RuleServiceRemote ruleServiceRemote;
 ```
 
-
 ### Remote-Standalone Mode
 jBPM-EE also supports remote execution between **separate servers**.  Just like embedded and collocated, this model shares the same Java APIs!  There are several communication protocols that can be used when leveraging this approach: REST, SOAP, or Remote EJB.  This mode may be used when an application needs to scale it's tiers independently.  Need to scale up jBPM?  Deploy more JBoss EAP nodes with jBPM-EE services deployed.  Need to scale the Custom Application?  Add more JBoss EAP nodes to the Custom Application cluster. 
 
@@ -70,3 +69,12 @@ jBPM-EE also supports remote execution between **separate servers**.  Just like 
 * Because the jBPM-EE services are deployed on a separate cluster than the Custom Application deployment, it allows independent scaling of the tiers.
 * Because SOAP and REST are supported, jBPM-EE can be integrated with other technologies outside of just Java.
 * SOAP and Rest [do not support distributed transactions](http://en.wikipedia.org/wiki/Distributed_transaction), while Remote EJBs do.  Therefore, if you need your application to participate in the same transaction as the workflow you are interacting with, it is recommended to use the Remote EJB interface.
+* Calling the jBPM-EE services from Java, but still want to use REST or SOAP?  jBPM-EE provides Java clients that communicate over these protocols.  
+```java
+ProcessService processService = RestClientFactory.getProcessService(REST_URL);
+TaskService taskService = RestClientFactory.getTaskService(REST_URL);
+WorkItemService workItemService = RestClientFactory.getWorkItemService(REST_URL);
+RuleService ruleService = RestClientFactory.getRuleService(REST_URL);
+```
+
+
