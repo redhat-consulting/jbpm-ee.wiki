@@ -3,3 +3,16 @@ jBPM-EE project is intended to promote enterprise setups.  jBPM leverages severa
 In order to participate in Container Managed Transactions, the database must support two phase commits.  This ensures that the writes / commits from one resource (say JMS) and another resources (like the Quartz Timers) are coordinated.  If one write fails, all writes / commits roll back.  If all succeed, the commit succeeds.
 
 The following databases provide 2 phase commit support: Oracle (10G, 11G), DB2 (v7.x), MySQL (5.5+), and MS SQL Server (2007+), Postgres.  
+
+Install MySQL or another supported database server on your workstation.
+
+* Create two database schemas for jBPM: jbpm & jbpm-timers
+* Create a database user/schema with administrative privileges 
+  * The example configuration use: jbpm with password: jbpm
+  * Examples: https://github.com/redhat-consulting/jbpm-ee/tree/master/jbpm-ee-services/jbpm-ee-services-base/resources
+
+* Deploy your datasources and JMS queues to JBoss to tie the jBPM-EE services to the installed database.
+  * This is done by copying the the following configurations to your JBoss EAP 6.1 standalone/deployments folder:
+    * jbpm-ee-ds.xml
+    * jbpm-ee-jms.xml
+    * jbpm-ee-timer-ds.xml
