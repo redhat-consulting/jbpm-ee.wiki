@@ -11,15 +11,16 @@ By defaut, jBPM-EE is configured to:
 
 
 ### Timers Waiting
-A global Quartz service continuously queries the jBPM Quartz tables, and when timers are ready to be executed, the Quartz service passes the execution off to a pool of processor threads.  
-
-By default, jBPM-EE is configured to: 
-* Leverage 25 timer execution threads per cluster node
+A global Quartz service continuously queries the jBPM Quartz tables.  The following diagram illustrates that when no timers are set to execute, no processes are retained in server memory. 
 
 [[images/timers/timers-waiting.png|height=300px|align=center]]
 
 
 ### Timers Executing
+When Quartz queries the jBPM Quartz tables and timers are "due" to be executed, the Quartz service passes the execution off to a pool of processor threads.  
+
+By default, jBPM-EE is configured to: 
+* Leverage 25 timer execution threads per cluster node
 
 [[images/timers/timers-executing.png|height=350px|align=center]]
 
