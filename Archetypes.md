@@ -1,9 +1,10 @@
 In order to deploy the archetypes, please make sure to complete these prerequisites.
 
-* Install and configure a database and configure the Application Server's data sources.
+* Install and configure a database.
+    * Read: [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
 
 * Determine your appropriate jBPM-EE Setup.  
-    * Read: https://github.com/redhat-consulting/jbpm-ee/wiki/Integration-Patterns
+    * Read: [Integration Patterns](https://github.com/redhat-consulting/jbpm-ee/wiki/Integration-Patterns)
 
 ##Embedded##
 * If you are running "embedded", create a project based on a the maven archetype **jbpm-ee-embedded-archetype**, by typing
@@ -82,6 +83,7 @@ remoteApp/
 | | | | | | | |____RestTest.java
 | | | | | | | |____SoapTest.java
 </pre>
+
     * issue a **mvn clean install** on the application, this will create a war file called **remoteApp.war** in remoteApp/target
     * deploy this application to JBoss AS 7/EAP 6
 
