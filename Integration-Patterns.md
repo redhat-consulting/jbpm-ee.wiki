@@ -61,4 +61,6 @@ private RuleServiceRemote ruleServiceRemote;
 
 
 ### Remote-Standalone Mode
+jBPM-EE also supports remote execution between **separate servers**.  Just like embedded and collocated, this model shares the same Java APIs!  There are several communication protocols that can be used when leveraging this approach: REST, SOAP, or Remote EJB.  
+
 [[images/deployment-architecture/remote.png|height=350px|align=center]]
