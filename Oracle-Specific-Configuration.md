@@ -7,9 +7,9 @@
 
 ###Instructions###
 
-To set up xa transactions for the users we have in oracle xe:
+To set up xa transactions for the users we have in Oracle XE:
 
-* Follow this for the rest of the tasks: (Example Oracle XA Datsource)[https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/Example_Oracle_XA_Datsource1.html]
+* Follow this for the rest of the tasks: [Example Oracle XA Datasource](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/Example_Oracle_XA_Datsource1.html)
 
 * On the database server log in as the oracle user, make sure that ORACLE_HOME, and ORACLE_SID are set and correct.
 ```
