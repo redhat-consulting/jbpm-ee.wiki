@@ -43,7 +43,6 @@ To begin, please install and configure a database.
 	
 	[[images/embedded/2_use_default_wkspace.png|height=400px|align=center]]
 	
-        Please check **Include snapshot archetypes**
 	[[images/embedded/3_chck_snpsht_jbpm_ee_embedded.png|height=400px|align=center]]
 	
 	[[images/embedded/4_customize_finish.png|height=400px|align=center]]
