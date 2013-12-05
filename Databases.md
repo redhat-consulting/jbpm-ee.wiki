@@ -16,3 +16,9 @@ Install MySQL or another supported database server on your workstation.
     * jbpm-ee-ds.xml
     * jbpm-ee-jms.xml
     * jbpm-ee-timer-ds.xml
+
+* For **Oracle DB** specific instructions please take a look at [Oracle Specific Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/Oracle-Specific-Configuration)
+
+* For all other supported database types, please refer to
+    * [JBoss EAP 6.1 Datasource Configuration](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-Datasource_Configuration.html)
+    * [JBoss EAP 6.1 Example Datasources](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-Example_Datasources.html)
