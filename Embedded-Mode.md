@@ -47,11 +47,12 @@ To begin, please install and configure a database.
 	
 	[[images/embedded/4_customize_finish.png|height=400px|align=center]]
 	
-	[[images/embedded/5_layout.png|height=400px|align=center]]	
-	
     * Please change the groupId and artifactId parameters to your desired name
     * Please note that if the dbType parameter is not provided, its value defaults to mysql, other possible values for designating your database's vendor are oracle, db2, and sqlserver at this time. 
     *  This will create a directory structure similar to
+
+       [[images/embedded/5_layout.png|height=400px|align=center]]
+    or	
     ```
     embeddedApp/
     |____embeddedApp
