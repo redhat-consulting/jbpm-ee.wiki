@@ -1,11 +1,11 @@
-##Environment:##
+###Environment:###
 * RHEL 6.5 
 * Oracle XE Release 11.2.0.2.0
 
-##Caveats##
+###Caveats###
 * If the user you are trying to connect with to your Oracle DB instance contains hyphen, please embed the user name in double quotes. i.e. "jbpm-timers"
 
-##Instructions##
+###Instructions###
 
 To set up xa transactions for the users we have in oracle xe:
 
