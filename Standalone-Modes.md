@@ -72,6 +72,18 @@ The following section guides you through creating a custom project that provides
     -DarchetypeArtifactId=jbpm-ee-remote-archetype \
     -DarchetypeGroupId=org.jbpm.jbpm-ee \
     ```
+    
+    or in JBoss Developer Studio/Eclipse, select **File** -> **New** -> **Project...** -> **Maven Project** and follow the screenshots
+	
+	[[images/remote/1_new_mvn_project.png|height=400px|align=center]]
+	
+	[[images/remote/2_use_default_wkspace.png|height=400px|align=center]]
+	
+	[[images/remote/3_chck_snpsht_jbpm-ee-remote.png|height=400px|align=center]]
+	
+	[[images/remote/4_customize_finish.png|height=400px|align=center]]
+	
+	[[images/remote/5_layout.png|height=400px|align=center]]
 
  This will create a directory structure similar to
     ```
