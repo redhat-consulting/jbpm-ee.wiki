@@ -30,7 +30,7 @@ kjarApp
 | | | | |____drools.rulebase.conf
 | | | | |____kmodule.info
 | | | | |____kmodule.xml
-| | | | |____WorkDefinitions.wid
+**| | | | |____WorkDefinitions.wid**
 | | | |____testTaskProcess.bpmn2
 | | | |____testWorkItemProcess.bpmn2
 ```
