@@ -15,3 +15,22 @@ The jBPM-EE project loads the Work Item Handler from a file [WorkDefinitions.wid
 ```
 
 Make sure you specify the "defaultHandler" property, which should map to the class you want to implement for the Work Item Handler, as seen in the example.
+
+```
+kjarApp
+|____pom.xml
+|____src
+| |____main
+| | |____java
+| | | |____barpackage
+| | | | |____LoanOrder.java
+| | | | |____TestHandler.java
+| | |____resources
+| | | |____META-INF
+| | | | |____drools.rulebase.conf
+| | | | |____kmodule.info
+| | | | |____kmodule.xml
+| | | | |____WorkDefinitions.wid
+| | | |____testTaskProcess.bpmn2
+| | | |____testWorkItemProcess.bpmn2
+```
