@@ -52,7 +52,7 @@ SQL> commit;
 Commit complete.
 ```
 
-##Datasource Configuration## 
+###Datasource Configuration###
 
 ```
 <datasource jta="false" jndi-name="java:/jdbc/jbpm-timers-non-xa" pool-name="JbpmTimersNonXADS">
