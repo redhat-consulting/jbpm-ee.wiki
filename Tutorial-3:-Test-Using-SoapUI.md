@@ -1,0 +1,1 @@
+If the application was deployed properly, the JBoss EAP will register EJB, ReST, and SOAP endpoints and announce them in the server log. Please use the urls to test your services.
