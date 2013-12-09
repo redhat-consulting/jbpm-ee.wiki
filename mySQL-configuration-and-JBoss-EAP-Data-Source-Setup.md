@@ -1,3 +1,4 @@
+###mySQL Configuration###
 Log in to mysql as the  root user, and execute the statements below.
 ```sql
 -- create jbpm user with password jbpm
@@ -23,10 +24,49 @@ mysql -u jbpm -p jbpm-timers < quartz/docs/dbTables/tables_mysql.sql
 
 If you completed all the tasks so for, you should have a mysql user 'jbpm' with password 'jbpm' and two databases, jbpm, and `jbpm-timers`, and the jbpm user will have administrative access to the two databases. The last statement imports the database objects that quartz needs to work properly.
 
+###JBoss EAP 6 Datasource setup###
 
-download Jboss EAP 6
-Create mysql driver module
-add mysql driver configuration to standalone-full.xml
-make sure netty is a global module for java:ee:1.1
-start the server
+* Download Jboss EAP 6 from the Application Platform section of the [Customer Portal](https://access.redhat.com/home)
+
+* Create mysql driver module
+    * When you are finished creating the module you should have a directory structure similar to
+```
+com
+|____mysql
+| |____main
+| | |____module.xml
+| | |____mysql-connector-java-5.X.XX.jar
+```
+* Create this structure by 
+```
+cd jboss-eap/modules
+mkdir -p com/mysql/main
+cp /path/to/mysql-connector-java-5.X.XX.jar com/mysql/modules
+```
+Create a file called module.xml in com/mysql/main/
+```
+vim com/mysql/main/module.xml
+```
+Make sure the file has the following content
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<module xmlns="urn:jboss:module:1.0" name="com.mysql">
+  <resources>
+    <resource-root path="mysql-connector-java-5.X.XX.jar"/>
+  </resources>
+  <dependencies>
+    <module name="javax.api"/>
+    <module name="javax.transaction.api"/>
+  </dependencies>
+</module>
+```
+Please replace the mysql-connector-java-5.X.XX.jar in the filename with your driver version.
+
+* Add mysql driver configuration to standalone-full.xml
+* Enable netty as a global module for java:ee:1.1
+* Start the server
+```
+bin/startup.sh -c standalone-full.xml
+```
+
 deploy datasource.xml files into standalone/deployments
