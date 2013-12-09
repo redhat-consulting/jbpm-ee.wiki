@@ -1,1 +1,0 @@
-The jbpm-ee project comes with preconfigured sample projects, that can be deployed to the configured application server. For a simple example, consider the jbpm-ee-remote application.
