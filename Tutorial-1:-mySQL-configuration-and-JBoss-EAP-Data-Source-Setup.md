@@ -87,7 +87,7 @@ cp standalone/configuration/standalone-full.xml standalone/configuration/standal
 ```
 vi standalone/configuration/standalone-full.xml
 ```
-Add the following XML snippet under the *<subsystem xmlns="urn:jboss:domain:datasources:1.1">* tag's *<drivers>* child tag.
+Add the following XML snippet under the &lt;subsystem xmlns="urn:jboss:domain:datasources:1.1"&gt; tag's &lt;drivers&gt; child tag.
 ```
 <driver name="mysql" module="com.mysql">
     <xa-datasource-class>com.mysql.jdbc.jdbc2.optional.MysqlXADataSource</xa-datasource-class>
@@ -95,7 +95,7 @@ Add the following XML snippet under the *<subsystem xmlns="urn:jboss:domain:data
 ```
 
 * Enable netty as a global module for java:ee:1.1
-Add the following XML snippet under the *<subsystem xmlns="urn:jboss:domain:ee:1.1">* tag if it does not exist
+Add the following XML snippet under the &lt;subsystem xmlns="urn:jboss:domain:ee:1.1"&gt; tag if it does not exist
 ```
 <global-modules>
     <module name="org.jboss.netty" slot="main"/>
