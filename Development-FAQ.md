@@ -1,4 +1,4 @@
-###Exception: java.lang.IllegalArgumentException: number of transferred bytes cannot be negative###
+###Q1. How to resolve "Exception: java.lang.IllegalArgumentException: number of transferred bytes cannot be negative"###
 If you encounter the exception below during startup:
 
 <pre>
@@ -47,7 +47,7 @@ Caused by: <b>java.lang.IllegalArgumentException: number of transferred bytes ca
 	at java.lang.Thread.run(Thread.java:724) [rt.jar:1.7.0_25]
 
 </pre>
-###Resolution:###
+###A1.###
 1. Please make sure a clean version of JBoss EAP is not running.
 2. Log into mysql as the root user.
 3. To recreate the jbpm database, issue a
