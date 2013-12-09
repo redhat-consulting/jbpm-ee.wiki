@@ -1,3 +1,8 @@
+##Prerequisites##
+* [mySQL](http://dev.mysql.com/downloads/)
+* [Quartz v 1.8.6](http://quartz-scheduler.org/downloads)
+* Jboss EAP 6 from the Application Platform section of the [Customer Portal](https://access.redhat.com/home)
+
 ###mySQL Configuration###
 Log in to mysql as the  root user, and execute the statements below.
 ```sql
