@@ -9,6 +9,7 @@ The following diagram describes that when using the EJB interfaces (Local and Re
 The following diagram describes that when using REST and SOAP interfaces, the transaction started by your application will be a separate transaction from the jBPM transaction.  This means, if the jBPM layer throws an exception, you will manually need to handle this in your code in terms of coordination with your application transaction.  Once the call to jBPM-EE SOAP/REST interfaces is successful, the jBPM-EE transaction is committed.  
 [[images/transactions/tx1.png|height=400px|align=center]]
 
+## Failure Scenarios
 [[images/transactions/process1.png|align=center]]
 [[images/transactions/process2.png|align=center]]
 [[images/transactions/process3.png|align=center]]
