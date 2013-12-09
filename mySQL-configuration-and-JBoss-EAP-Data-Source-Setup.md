@@ -50,7 +50,7 @@ com
 ```
 cd jboss-eap/modules
 mkdir -p com/mysql/main
-cp /path/to/mysql-connector-java-5.X.XX.jar com/mysql/modules
+cp /path/to/mysql-connector-java-5.X.XX.jar com/mysql/main
 ```
 Create a file called module.xml in com/mysql/main/
 ```
