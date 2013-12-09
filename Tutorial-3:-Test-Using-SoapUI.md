@@ -36,4 +36,4 @@ The deployment logs contain the registered endpoints for custom-application-remo
  mtomEnabled=false
 </pre>
 
-Please use the addresses from these logs to test the endpoints via SoapUI.
+Please use the addresses from your server's logs to test the endpoints via SoapUI.
