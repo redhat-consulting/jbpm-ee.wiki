@@ -1,4 +1,4 @@
-[Watch the video](http://www.youtube.com/watch?v=39ynC8Zgkq4&feature=youtube_gdata)
+[Watch the video](https://www.youtube.com/watch?v=39ynC8Zgkq4)
 
 ##Prerequisites##
 * [mySQL](http://dev.mysql.com/downloads/)
