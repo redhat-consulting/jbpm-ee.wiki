@@ -33,6 +33,14 @@ mysql -u jbpm -p jbpm-timers < quartz/docs/dbTables/tables_mysql.sql
 ```
 If you completed all the tasks so for, you should have a mysql user 'jbpm' with password 'jbpm' and two databases, jbpm, and `jbpm-timers`, and the jbpm user will have administrative access to the two databases. The last statement imports the database objects that quartz needs to work properly.
 
+To undo these changes execute the following SQL statements as the mysql root user:
+```sql
+-- remove mysql jbpm user
+drop user 'jbpm'@'localhost';
+-- drop the jbpm datasources
+drop database `jbpm-timers`;
+drop database jbpm;
+```
 ###JBoss EAP 6 Datasource setup###
 
 * Download Jboss EAP 6 from the Application Platform section of the [Customer Portal](https://access.redhat.com/home)
