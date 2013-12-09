@@ -68,9 +68,30 @@ Make sure the file has the following content
 </module>
 ```
 Please replace the mysql-connector-java-5.X.XX.jar in the filename with your driver version.
+* Back-up standalone-full.xml
+```
+cp standalone/configuration/standalone-full.xml standalone/configuration/standalone-full.xml.bak
+```
 
 * Add mysql driver configuration to standalone-full.xml
+```
+vi standalone/configuration/standalone-full.xml
+```
+Add the following XML snippet under the *<subsystem xmlns="urn:jboss:domain:datasources:1.1">* tag's *<drivers>* child tag.
+```
+<driver name="mysql" module="com.mysql">
+    <xa-datasource-class>com.mysql.jdbc.jdbc2.optional.MysqlXADataSource</xa-datasource-class>
+</driver>
+```
+
 * Enable netty as a global module for java:ee:1.1
+Add the following XML snippet under the *<subsystem xmlns="urn:jboss:domain:ee:1.1">* tag if it does not exist
+```
+<global-modules>
+    <module name="org.jboss.netty" slot="main"/>
+</global-modules>
+
+```
 * Start the server
 ```
 bin/startup.sh -c standalone-full.xml
