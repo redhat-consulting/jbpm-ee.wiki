@@ -110,5 +110,4 @@ The following section guides you through creating a custom project that provides
     ```
 
     * Issue a **mvn clean install** on the application, this will create a war file called **remoteApp.war** in remoteApp/target
-    * Deploy the *.xml files in the resources to JBoss AS 7/EAP 6
     * Deploy this application to JBoss AS 7/EAP 6
