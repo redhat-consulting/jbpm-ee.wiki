@@ -16,11 +16,7 @@ There are five topics which Red Hat will cover in this report
 
 Figure 1 - High level view of the jBPM-EE Projects.
 
-\
-
 [diagram]
-
-\
 
 The jBPM-EE Project is split up into a number of subprojects
 
@@ -39,15 +35,9 @@ the jbpm-ee-services
 
 'test' projects – Used in testing jbpm-ee, can be ignored
 
-\
-
 Figure 2 - High level view of the jBPM-EE Services.
 
-\
-
 [diagram]
-
-\
 
 jBPM-EE is designed around a set of EJB 3.1 Singleton, Stateless, and
 Message Driven beans. The REST and SOAP interfaces wrap these EJBs and
@@ -106,9 +96,7 @@ At time of writing, jBPM-EE is based off jBPM Community Release
 future, but an exact timeline is not available. jBPM-EE is expected to
 require few or no changes when supported binaries become available. 
 
-###Installation###
-
-
+###3. Installation###
 
 ####3.1 Environment Setup####
 
