@@ -116,7 +116,7 @@ Run As ->Maven Build...
 * On the goals line, type in “clean install”, without the quotes.
 * Check “Skip Tests”
 * Click “Run”
-
+[[images/users_guide/image001.png|height=400px|align=center]]
 
 This will install the jBPM-EE project artifacts and its dependencies. It
 may take some time to complete
