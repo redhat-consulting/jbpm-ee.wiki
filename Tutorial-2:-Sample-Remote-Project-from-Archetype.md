@@ -1,6 +1,6 @@
 [Watch the Video](http://www.youtube.com/watch?v=0oWbwv3m0uI)
 
-The jbpm-ee project comes with preconfigured sample projects, that can be deployed to the configured application server. For a simple example, consider the jbpm-ee-remote application. This tutorial will guide you through deploying datasources, the database specific jbpm-ee-services.war, and the remote client sample into JBoss EAP 6.
+The jbpm-ee project comes with preconfigured sample projects, that can be deployed to the configured application server. This tutorial will guide you through deploying datasources, the database specific jbpm-ee-services.war, and the remote client sample into JBoss EAP 6.
 
 ##Prerequisites##
 * mysql and JBoss EAP 6 configuration from [Tutorial 1](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
@@ -47,11 +47,10 @@ This will build all the necessary artifacts and archetypes and the end of the pr
 [INFO] ------------------------------------------------------------------------
 ```
 
-For the remote project we need to deploy 3 datasource XML files and 2 artifacts:
+For the remote project we need to deploy 3 datasource XML files and 1 artifact:
 * jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-base/resources/jbpm-ee-ds.xml
 * jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-base/resources/jbpm-ee-jms.xml
 * jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-base/resources/jbpm-ee-timer-ds.xml
 * jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-mysql/target/jbpm-ee-services.war
-* jbpm-ee-1.0.0/jbpm-ee-samples/jbpm-ee-remote-sample/custom-application-remote/target/custom-application-remote.war 
 
 Please copy the files to the standalone/deployments directory to register the datasources and deploy the framework and the remote application.
