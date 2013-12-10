@@ -96,9 +96,11 @@ There are cases where Java object definitions might only exist in deployed kjars
 
 The application, on startup will need to register the interceptor with JBoss using the following code:
 ```
-EJBClientContext.getCurrent().registerInterceptor(0, new MapSerializationInterceptor());
+static{
+    EJBClientContext.getCurrent().registerInterceptor(0, new MapSerializationInterceptor());
+}
 ```
-An example of this may be found in the custom-application-remote project under org.jbpm.ee.test.BaseTest.
+The EJB interceptor, should be statically defined (or defined as a singleton for the application. An example of this may be found in the custom-application-remote project under org.jbpm.ee.test.BaseTest.
 
 ####4.4 Starting a Process####
 
