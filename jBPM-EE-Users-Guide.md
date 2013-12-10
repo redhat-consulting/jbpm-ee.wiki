@@ -16,13 +16,12 @@ Figure 1 - High level view of the jBPM-EE Projects.
 The jBPM-EE Project is split up into a number of sub-projects:
 
 jbpm-ee-client – Classes and Interfaces for interacting with the jbpm-ee-services
-
 * local – Interfaces for local EJB
 * remote – Interfaces for remote EJB
 * ws – Interfaces for SOAP and REST
 
 jbpm-ee-services – EJB, REST, SOAP, and JMS services that interact with the underlying jBPM framework 
-
+jbpm-ee-samples - Sample projects demonstrating the functionality that is offered by jBPM-EE
 jbpm-ee-archatypes-\*-archetype – Template projects for interacting with the jbpm-ee-services
 
 'test' projects – Used in testing jbpm-ee, can be ignored
@@ -96,7 +95,7 @@ All jBPM-EE projects utilize Apache Maven for compilation and dependency managem
 
 Utilizing the existing archetypes simplifies initial project creation substantially. However, it’s important to consider how the final application will be deployed. In all cases, jbpm-ee-services.war must be deployed in a container supporting JPA, EJBs, JAX-RS, and JAX-WS, such as JBoss.
 
--   Same JVM: It’s recommended to use the Local EJB interfaces for performance reasons. Create an EAR project (use jbpm-ee-external-ear as an example). Note that maven creates ‘skinny’ wars and uses a single lib folder in the EAR for all project dependencies. Projects would depend upon jbpm-ee-client-local. 
+-   Same JVM: It’s recommended to use the Local EJB interfaces for performance reasons. Create an EAR project (use custom-application-local-ear as an example). Note that maven creates ‘skinny’ wars and uses a single lib folder in the EAR for all project dependencies. Projects would depend upon jbpm-ee-client-local. 
 -   Separate JVM: Use Remote EJB, REST, or SOAP interfaces, depending on requirements. Projects would depend upon jbpm-ee-client-remote or jbpm-ee-client-ws.
 
 ####4.2 KJAR and ReleaseId####
