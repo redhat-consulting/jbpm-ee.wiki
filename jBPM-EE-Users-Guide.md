@@ -247,17 +247,12 @@ documentation for EAP 6.1. 
 
 Required Modifications:
 
--   org.jbpm.ee.services.ejb.impl EJBs require the addition of
-    @SecurityDomain. @RolesAllowed will also be required if requirements
-    include the application only being accessible by users of a certain
-    group. Documentation is available in the EAP 6.1 security
-    documentation. The EAP Quickstarts also contain examples of
-    utilizing JBoss’s security domain.
+-   org.jbpm.ee.services.ejb.impl EJBs require the addition of @SecurityDomain. @RolesAllowed will also be required if requirements include the application only being accessible by users of a certain group. Documentation is available in the [EAP 6.1 security documentation](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Security_Guide/Use_EJB_Security_Annotations.html). The [EAP Quickstarts](https://github.com/jboss-developer/jboss-eap-quickstarts/tree/master/ejb-security-interceptors) also contain examples of utilizing JBoss’s security domain.
 -   Though REST may be secured separately, RESTeasy will utilize the EJB
     delegate’s security restrictions.
 -   org.jbpm.ee.services.ws SOAP implementation classes will require
-    WS-Security Endpoint Configurations , detailed in the WS-Security
-    documentation.
+    WS-Security Endpoint Configurations , detailed in the [WS-Security
+    documentation](https://docs.jboss.org/author/display/JBWS/WS-Security?_sscc=t).
 
 -   Deployment
 
@@ -270,8 +265,8 @@ expects the datasource to be available with the JNDI name
 “jdbc/arquillian-jbpmmain”
 
 For coordinated transaction support, Red Hat recommends the datasource
-be configured as an XA datasource. Instructions may be found in the EAP
-Administration and Configuration Guide.
+be configured as an XA datasource. Instructions may be found in the [EAP
+Administration and Configuration Guide](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-XA_Datasources.html).
 
 ####5.2 JMS Queue####
 
@@ -281,5 +276,5 @@ at the time of writing, expects the queues to be available with the JNDI
 names “jms/JBPMCommandRequestQueue” as a JMS Queue and
 “jms/JBPMCommandResponseQueue” as a JMS Topic.
 
-Instructions may be found in the EAP Administration and Configuration
-Guide.
+Instructions may be found in the [EAP Administration and Configuration
+Guide](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-Configuration.html).
