@@ -8,11 +8,11 @@ There are five topics which Red Hat will cover in this report
 * Application Development
 * Deployment
 * Design and Development
-
+<!--
 Figure 1 - High level view of the jBPM-EE Projects.
 
 [diagram]
-
+-->
 The jBPM-EE Project is split up into a number of sub-projects:
 
 jbpm-ee-client – Classes and Interfaces for interacting with the jbpm-ee-services
@@ -25,11 +25,11 @@ jbpm-ee-samples - Sample projects demonstrating the functionality that is offere
 jbpm-ee-archatypes-\*-archetype – Template projects for interacting with the jbpm-ee-services
 
 'test' projects – Used in testing jbpm-ee, can be ignored
-
+<!--
 Figure 2 - High level view of the jBPM-EE Services.
 
 [diagram]
-
+-->
 jBPM-EE is designed around a set of EJB 3.1 Singleton, Stateless, and Message Driven beans. The REST and SOAP interfaces wrap these EJBs and share their interfaces. 
 
 ###2.1 Singleton EJBs###
@@ -74,17 +74,9 @@ Please refer to the jBPM-EE project setup guide. It will walk you through downlo
 
 Prior to deploying jBPM-EE artifacts on JBoss or other containers, such as GlassFish, jBPM-EE must first be compiled, packaged, and installed.
 
-From within JBDS, right click on the jbpm-ee-parent project and choose
+Please Refer to [Tutorial 1](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup) and [Tutorial 2](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype) for installation and configuration information.
 
-Run As ->Maven Build...
-
-* On the goals line, type in "clean install", without the quotes.
-* Check "Skip Tests"
-* Click "Run"
-
-[[images/users_guide/image001.png|height=400px|align=center]]
-
-This will install the jBPM-EE project artifacts and its dependencies. It may take some time to complete
+After you have competed the Tutorials, your maven repository will contain jBPM-EE project artifacts and their dependencies.
 
 
 ####4.1 Apache Maven####
