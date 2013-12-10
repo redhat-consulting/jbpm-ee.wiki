@@ -4,7 +4,7 @@ Once the applications from Tutorial 1 and 2 were configured and deployed properl
 
 ##Prerequisites##
 * [Tutorial 1](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
-* [Tutorial 2](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project)
+* [Tutorial 2](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype)
 * [SoapUI](http://www.soapui.org/)
 
 ##Test Endpoints##
