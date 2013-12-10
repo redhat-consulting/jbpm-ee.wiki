@@ -12,12 +12,16 @@ jBPM-EE can be embedded with your application as a single deployable by leveragi
 ```java
 @EJB
 private AsyncCommandExecutorLocal asyncCommandExecutorService;
+
 @EJB
 private ProcessServiceLocal processService;
+
 @EJB
 private TaskServiceLocal taskService;
+
 @EJB
 private WorkItemServiceLocal workItemService;
+
 @EJB
 private RuleServiceLocal ruleService;
 ```
