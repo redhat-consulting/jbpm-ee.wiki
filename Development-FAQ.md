@@ -63,3 +63,15 @@ Caused by: <b>java.lang.IllegalArgumentException: number of transferred bytes ca
 ```
 5. Re-import the mysql specific ddl into jbpm-timers from the quartz/docs/dbTables directory (tables_mysql.sql)
 6. Start the clean version of JBoss EAP, with the datasources and the jbpm-ee-services.war in the deployments folder.
+
+<!--
+###Q2. Issues with marshalling/unmarshalling EJBs. ###
+
+###A2.###
+Please add this to your EJB.
+```
+static {
+    EJBClientContext.getCurrent().registerInterceptor(0, new MapSerializationInterceptor());
+}
+```
+-->
