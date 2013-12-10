@@ -16,9 +16,11 @@ jbpm-ee-client – Classes and Interfaces for interacting with the jbpm-ee-servi
 * remote – Interfaces for remote EJB
 * ws – Interfaces for SOAP and REST
 
-*jbpm-ee-services* – EJB, REST, SOAP, and JMS services that interact with the underlying jBPM framework 
-*jbpm-ee-samples* - Sample projects demonstrating the functionality that is offered by jBPM-EE
-*jbpm-ee-archatypes-\*-archetype* – Template projects for interacting with the jbpm-ee-services
+**jbpm-ee-services** – EJB, REST, SOAP, and JMS services that interact with the underlying jBPM framework 
+
+**jbpm-ee-samples** - Sample projects demonstrating the functionality that is offered by jBPM-EE
+
+**jbpm-ee-archatypes** – Template projects for interacting with the jbpm-ee-services
 
 'test' projects – Used in testing jbpm-ee, can be ignored
 
