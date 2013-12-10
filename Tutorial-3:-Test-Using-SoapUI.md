@@ -1,3 +1,5 @@
+[Watch the Video](http://www.youtube.com/watch?v=kbDKdNUsoBw)
+
 Once the applications from Tutorial 1 and 2 were configured and deployed properly, JBoss EAP will register EJB, ReST, and SOAP endpoints and announce them in the server log. Please use the urls to test your services.
 
 ##Prerequisites##
