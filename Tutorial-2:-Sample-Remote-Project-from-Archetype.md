@@ -2,13 +2,13 @@
 
 The jbpm-ee project comes with preconfigured sample projects, that can be deployed to the configured application server. This tutorial will guide you through deploying datasources, the database specific jbpm-ee-services.war, and the remote client sample into JBoss EAP 6.
 
-##Prerequisites##
+###Prerequisites###
 * mysql and JBoss EAP 6 configuration from [Tutorial 1](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
 * [jbpm-ee v.1.0.0](https://github.com/redhat-consulting/jbpm-ee/archive/1.0.0.zip)
 * maven configured properly
 
 
-##Build and Deploy Applications##
+###Build and Deploy Applications###
 The jbpm-ee framework uses maven for build and dependency management. To build and deploy the framework and the remote application you need to unzip [jbpm-ee v.1.0.0](https://github.com/redhat-consulting/jbpm-ee/archive/1.0.0.zip), then from your terminal
 
 ```
@@ -55,5 +55,60 @@ For the remote project we need to deploy 3 datasource XML files and 1 artifact:
 
 Please copy the files to the standalone/deployments directory to register the datasources and deploy the framework.
 
-##Remote Application from Archetype##
+###Create a Project with Standalone Maven Archetype###
 
+The following section guides you through creating a custom project that provides the default structure and dependencies for creating a new application that conforms to the collocated and remote standalone modes. We accomplish this project templating by using Maven Archetypes. Read [Maven Archetype](http://maven.apache.org/guides/introduction/introduction-to-archetypes.html)
+
+* If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
+    * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
+      * jbpm-ee-services/jbpm-ee-services-mysql
+    * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing 
+
+    ```
+    mvn archetype:generate \
+    -DgroupId=com.mycompany.app \
+    -DartifactId=remoteApp \
+    -DarchetypeArtifactId=jbpm-ee-remote-archetype \
+    -DarchetypeGroupId=org.jbpm.jbpm-ee \
+    ```
+    
+    or in JBoss Developer Studio/Eclipse, select **File** -> **New** -> **Project...** -> **Maven Project** and follow the screenshots
+	
+	[[images/remote/1_new_mvn_project.png|height=400px|align=center]]
+	
+	[[images/remote/2_use_default_wkspace.png|height=400px|align=center]]
+	
+	[[images/remote/3_chck_snpsht_jbpm-ee-remote.png|height=400px|align=center]]
+	
+	[[images/remote/4_customize_finish.png|height=400px|align=center]]
+	
+	[[images/remote/5_layout.png|height=400px|align=center]]
+
+ This will create a directory structure similar to
+    ```
+    remoteApp/
+    |____pom.xml
+    |____remoteApp
+    | |____pom.xml
+    | |____resources
+    | | |____jbpm-ee-ds.xml
+    | | |____jbpm-ee-jms.xml
+    | | |____jbpm-ee-timer-ds.xml
+    | |____src
+    | | |____main
+    | | | |____java
+    | | | | |____com
+    | | | | | |____mycompany
+    | | | | | | |____app
+    | | | | | | | |____BaseEJBTest.java
+    | | | | | | | |____BaseTest.java
+    | | | | | | | |____EJBRemoteTest.java
+    | | | | | | | |____exception
+    | | | | | | | | |____TestRuntimeException.java
+    | | | | | | | |____RestTest.java
+    | | | | | | | |____SoapTest.java
+    ```
+
+    * Issue a **mvn clean install** on the application, this will create a war file called **remoteApp.war** in remoteApp/target
+    * Deploy the *.xml files in the resources to JBoss AS 7/EAP 6
+    * Deploy this application to JBoss AS 7/EAP 6
