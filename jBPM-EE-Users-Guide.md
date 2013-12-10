@@ -113,34 +113,15 @@ as GlassFish, jBPM-EE must first be compiled, packaged, and installed.
 From within JBDS, right click on the jbpm-ee-parent project and choose
 Run As ->Maven Build...
 
-* On the goals line, type in “clean install”, without the quotes.
-* Check “Skip Tests”
-* Click “Run”
+* On the goals line, type in "clean install", without the quotes.
+* Check "Skip Tests"
+* Click "Run"
+
 [[images/users_guide/image001.png|height=400px|align=center]]
 
 This will install the jBPM-EE project artifacts and its dependencies. It
 may take some time to complete
 
-
-####3.3 New Project Creation - Archetypes####
-
-For the sake of convenience, Red Hat has created a number of maven
-project archetypes to speed up development. Use the following
-instructions to utilize the archetypes when creating a project. 
-
-* In JBDS, Select File-\>New-\>Maven Project
-* Click “Next”
-* Check “Include Snapshot archetypes”
-* In Filter, type “org.jbpm.jbpm-ee”
-* Select the protocol the project will communicate with jBPM-EE services over
-* Click "Next"
-* Fill out the Group, Artifact, and Version information
-* Click "Finish"
-
-Each template project comes with an example of how to call the jBM-EE
-services.
-
-* Application Development
 
 ####4.1 Apache Maven####
 
