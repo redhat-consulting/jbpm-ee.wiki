@@ -8,11 +8,7 @@ There are five topics which Red Hat will cover in this report
 * Application Development
 * Deployment
 * Design and Development
-<!--
-Figure 1 - High level view of the jBPM-EE Projects.
 
-[diagram]
--->
 The jBPM-EE Project is split up into a number of sub-projects:
 
 jbpm-ee-client – Classes and Interfaces for interacting with the jbpm-ee-services
@@ -20,16 +16,12 @@ jbpm-ee-client – Classes and Interfaces for interacting with the jbpm-ee-servi
 * remote – Interfaces for remote EJB
 * ws – Interfaces for SOAP and REST
 
-jbpm-ee-services – EJB, REST, SOAP, and JMS services that interact with the underlying jBPM framework 
-jbpm-ee-samples - Sample projects demonstrating the functionality that is offered by jBPM-EE
-jbpm-ee-archatypes-\*-archetype – Template projects for interacting with the jbpm-ee-services
+*jbpm-ee-services* – EJB, REST, SOAP, and JMS services that interact with the underlying jBPM framework 
+*jbpm-ee-samples* - Sample projects demonstrating the functionality that is offered by jBPM-EE
+*jbpm-ee-archatypes-\*-archetype* – Template projects for interacting with the jbpm-ee-services
 
 'test' projects – Used in testing jbpm-ee, can be ignored
-<!--
-Figure 2 - High level view of the jBPM-EE Services.
 
-[diagram]
--->
 jBPM-EE is designed around a set of EJB 3.1 Singleton, Stateless, and Message Driven beans. The REST and SOAP interfaces wrap these EJBs and share their interfaces. 
 
 ###2.1 Singleton EJBs###
