@@ -5,8 +5,6 @@ The jBPM-EE project provides a common framework to promote standard interactions
   * [Standalone Modes](/redhat-consulting/jbpm-ee/wiki/Standalone-Modes)
 * [Transactions](/redhat-consulting/jbpm-ee/wiki/Transactions)
 * [Timers](/redhat-consulting/jbpm-ee/wiki/Timers)
-* [Client Dependencies](/redhat-consulting/jbpm-ee/wiki/Client-Dependencies)
-* [Archetypes](/redhat-consulting/jbpm-ee/wiki/Archetypes)
 
 ####Tutorials####
 * [Tutorial 1: mySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
