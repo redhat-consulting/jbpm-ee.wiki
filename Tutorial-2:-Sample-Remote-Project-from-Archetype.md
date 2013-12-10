@@ -53,4 +53,7 @@ For the remote project we need to deploy 3 datasource XML files and 1 artifact:
 * jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-base/resources/jbpm-ee-timer-ds.xml
 * jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-mysql/target/jbpm-ee-services.war
 
-Please copy the files to the standalone/deployments directory to register the datasources and deploy the framework and the remote application.
+Please copy the files to the standalone/deployments directory to register the datasources and deploy the framework.
+
+##Remote Application from Archetype##
+
