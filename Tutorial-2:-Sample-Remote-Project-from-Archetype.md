@@ -5,7 +5,7 @@ The jbpm-ee project comes with preconfigured sample projects, that can be deploy
 ###Prerequisites###
 * mysql and JBoss EAP 6 configuration from [Tutorial 1](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
 * [jbpm-ee v.1.0.0](https://github.com/redhat-consulting/jbpm-ee/archive/1.0.0.zip)
-* maven - All jBPM-EE projects utilize Apache Maven for compilation and dependency management. Red Hat recommends using Maven for all client application development to simplify dependency management. 
+* [maven](http://maven.apache.org/guides/) - All jBPM-EE projects utilize Apache Maven for compilation and dependency management. Red Hat recommends using Maven for all client application development to simplify dependency management. 
 
 
 ###Build and Deploy Applications###
