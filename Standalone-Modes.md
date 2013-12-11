@@ -1,7 +1,7 @@
 ### Collocated-Standalone Mode
 jBPM-EE can also be collocated within the same Java EE Application Server, but not deployed with your application.  This approach may be leveraged if there are several applications within the same server that need to share jBPM services, but are not able to be deployed together within the same Enterprise Archive (EAR).  Because the jBPM-EE Service WAR is a separate deployable from your Custom Application, Local EJBs are not possible since the application reside within separate classloaders.  Therefore, jBPM-EE leverages Remote @EJB 3.1.  
 
-[[images/deployment-architecture/collocated.png|height=400px|align=center]]
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/deployment-architecture/collocated.png|height=400px|align=center]]
 
 **Why is collocated-standalone mode the next-best method of integration?**
 * Because the jBPM-EE services are contained within the same server, there is no network-latency between the Custom Application and the jBPM Services. 
@@ -33,7 +33,7 @@ private RuleServiceRemote ruleServiceRemote;
 ### Remote-Standalone Mode
 jBPM-EE also supports remote execution between **separate servers**.  Just like embedded and collocated, this model shares the same Java APIs!  There are several communication protocols that can be used when leveraging this approach: REST, SOAP, or Remote EJB.  This mode may be used when an application needs to scale it's tiers independently.  Need to scale up jBPM?  Deploy more JBoss EAP nodes with jBPM-EE services deployed.  Need to scale the Custom Application?  Add more JBoss EAP nodes to the Custom Application cluster. 
 
-[[images/deployment-architecture/remote.png|height=350px|align=center]]
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/deployment-architecture/remote.png|height=350px|align=center]]
 
 **When should you leverage remote-standalone mode, and what are your trade offs with the different protocols?**
 * Because the jBPM-EE services are deployed on a separate cluster than the Custom Application deployment, it allows independent scaling of the tiers.
@@ -75,15 +75,15 @@ The following section guides you through creating a custom project that provides
     
     or in JBoss Developer Studio/Eclipse, select **File** -> **New** -> **Project...** -> **Maven Project** and follow the screenshots
 	
-	[[images/remote/1_new_mvn_project.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/remote/1_new_mvn_project.png|height=400px|align=center]]
 	
-	[[images/remote/2_use_default_wkspace.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/remote/2_use_default_wkspace.png|height=400px|align=center]]
 	
-	[[images/remote/3_chck_snpsht_jbpm-ee-remote.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/remote/3_chck_snpsht_jbpm-ee-remote.png|height=400px|align=center]]
 	
-	[[images/remote/4_customize_finish.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/remote/4_customize_finish.png|height=400px|align=center]]
 	
-	[[images/remote/5_layout.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/remote/5_layout.png|height=400px|align=center]]
 
  This will create a directory structure similar to
     ```
