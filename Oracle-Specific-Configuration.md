@@ -105,7 +105,6 @@ For instance:
 And that there is a directory structure similar to:
 ```
 com
-|____.DS_Store
 |____oracle
 | |____ojdbc6
 | | |____main
