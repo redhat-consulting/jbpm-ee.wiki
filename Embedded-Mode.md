@@ -1,6 +1,6 @@
 jBPM-EE can be embedded with your application as a single deployable by leveraging Enterprise Archives (EAR) format.  This approach is preferred when integrating with jBPM.  When leveraging this approach, your application can take advantage of `@EJB` and `@Inject` annotations to integrate the jBPM services into your application!
 
-[[images/deployment-architecture/embedded.png|height=400px|align=center]]
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/deployment-architecture/embedded.png|height=400px|align=center]]
 
 **Why is embedded mode the preferred method of integration?**
 * Because the jBPM-EE services are contained within the same deployable as your application, this approach does not require Java serialization, which makes it the fastest approach.
@@ -43,14 +43,14 @@ To begin, please install and configure a database.
     ```
 	or in JBoss Developer Studio/Eclipse, select **File** -> **New** -> **Project...** -> **Maven Project** and follow the screenshots
 	
-	[[images/embedded/1_new_mvn_project.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/1_new_mvn_project.png|height=400px|align=center]]
 	
-	[[images/embedded/2_use_default_wkspace.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/2_use_default_wkspace.png|height=400px|align=center]]
 	
-	[[images/embedded/3_chck_snpsht_jbpm_ee_embedded.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/3_chck_snpsht_jbpm_ee_embedded.png|height=400px|align=center]]
         Please check the "Include snapshot archetypes" checkbox, then filter on jbpm-ee-embedded-archetype
 	
-	[[images/embedded/4_customize_finish.png|height=400px|align=center]]
+	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/4_customize_finish.png|height=400px|align=center]]
 	
     * Please change the groupId and artifactId parameters to your desired name
     * Please note that if the dbType parameter is not provided, its value defaults to mysql, other possible values for designating your database's vendor are oracle, db2, and sqlserver at this time. 
