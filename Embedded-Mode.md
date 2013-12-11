@@ -56,7 +56,7 @@ To begin, please install and configure a database.
     * Please note that if the dbType parameter is not provided, its value defaults to mysql, other possible values for designating your database's vendor are oracle, db2, and sqlserver at this time. 
     *  This will create a directory structure similar to
 
-       [[images/embedded/5_layout.png|height=400px|align=center]]
+       [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/5_layout.png|height=400px|align=center]]
     or	
     ```
     embeddedApp/
