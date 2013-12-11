@@ -7,13 +7,13 @@ The Workflow Processes move to a Timer node.  At that point, a reference to the 
 By defaut, jBPM-EE is configured to: 
 * Coordinates the jBPM Process / jBPM Quartz writes to a single transaction
 
-[[images/timers/timers-scheduling.png|height=350px|align=center]]
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/timers/timers-scheduling.png|height=350px|align=center]]
 
 
 ### Timers Waiting
 A global Quartz service continuously queries the jBPM Quartz tables.  The following diagram illustrates that when no timers are set to execute, no processes are retained in server memory. 
 
-[[images/timers/timers-waiting.png|height=300px|align=center]]
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/timers/timers-waiting.png|height=300px|align=center]]
 
 
 ### Timers Executing
@@ -22,7 +22,7 @@ When Quartz queries the jBPM Quartz tables and timers are "due" to be executed, 
 By default, jBPM-EE is configured to: 
 * Leverage 25 timer execution threads per cluster node
 
-[[images/timers/timers-executing.png|height=350px|align=center]]
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/timers/timers-executing.png|height=350px|align=center]]
 
 
 ### Frequently Asked Questions
