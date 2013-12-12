@@ -18,7 +18,7 @@ The following diagram describes that when using REST and SOAP interfaces, the tr
 
 ###Knowledge Sessions###
 
-A session is the runtime interface to interact with the engine.  Session can be in memory or persisted.  A session loads process instances on the fly.  By default, there are no process instances in a session, they are all loaded on demand.  A workflow does not have to be completed or resumed from the session that it was started.  There are 2 commonly used strategies: *session per request*, and *session per process instance*.
+A session is the runtime interface to interact with the engine.  Session can be in memory or persisted.  A session loads process instances on the fly.  By default, there are no process instances in a session, they are all loaded on demand.  A workflow does not have to be completed or resumed from the session that it was started.  There are 2 commonly used strategies: **session per request**, and **session per process instance**.
 
 ####Session per Request####
 If your session does not contain any state and you do not use any timers, you can just instantiate a session on request and dispose it afterwards.  Session management is fairly simple, just create and dispose every time.
