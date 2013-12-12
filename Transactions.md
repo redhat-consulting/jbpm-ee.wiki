@@ -16,7 +16,7 @@ The following diagram describes that when using REST and SOAP interfaces, the tr
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=80px|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px|align=center]]
 
-###Knowledge Session###
+###Knowledge Sessions###
 
 A session is the runtime interface to interact with the engine.  Session can be in memory or persisted.  A session loads process instances on the fly.  By default, there are no process instances in a session, they are all loaded on demand.  A workflow does not have to be completed or resumed from the session that it was started.  There are 2 commonly used strategies: session per request or session per process instance.
 
