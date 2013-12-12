@@ -1,6 +1,6 @@
 ###Introduction###
 
-This document covers installation and usage of the JBoss Business Process Management Enterprise Edition (jBPM-EE) service layer. This report provides an overview of the service layer, which can be scaled and modified to handle Bank Of America’s current and future enterprise project needs.  
+This document covers installation and usage of the JBoss Business Process Management Enterprise Edition (jBPM-EE) service layer. This report provides an overview of the service layer, which can be scaled and modified to handle your current and future enterprise project needs.  
 
 There are five topics which Red Hat will cover in this report
 * Design
@@ -61,7 +61,7 @@ require few or no changes when supported binaries become available. 
 
 ####3.1 Environment Setup####
 
-Please refer to the jBPM-EE project setup guide. It will walk you through downloading the jBPM-EE sources, setting up JBoss Developer Studio (JBDS), and setting up development databases. 
+Please refer to the [jBPM-EE project setup guide](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup). It will walk you through downloading the jBPM-EE sources, setting up JBoss Developer Studio (JBDS), and setting up development databases.
 
 
 ####3.2 jBPM-EE Installation####
@@ -156,12 +156,12 @@ Required Modifications:
 ####5.1 Datasource####
 
 jBPM-EE uses only JPA entities and is database agnostic. An example datasource may be found under in
-jbpm-ee-services/resources/jbpm-ee-ds.xml. jBPM-EE, at time of writing, expects the datasource to be available with the JNDI name “jdbc/arquillian-jbpmmain”
+jbpm-ee-services-base/resources/jbpm-ee-ds.xml. jBPM-EE, at time of writing, expects three (3) datasources to be available with the JNDI names “jdbc/jbpm-main”,“jdbc/jbpm-timers-xa”, and “jdbc/jbpm-timers-non-xa”.
 
 For coordinated transaction support, Red Hat recommends the datasource be configured as an XA datasource. Instructions may be found in the [EAP Administration and Configuration Guide](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-XA_Datasources.html).
 
 ####5.2 JMS Queue####
 
-jBPM-EE, likewise, is JMS Queue agnostic. An example JMS configuration may be found under jbpm-ee-services/resources/jbpm-ee-jms.xml. jBPM-EE, at the time of writing, expects the queues to be available with the JNDI names “jms/JBPMCommandRequestQueue” as a JMS Queue and “jms/JBPMCommandResponseQueue” as a JMS Topic.
+jBPM-EE, likewise, is JMS Queue agnostic. An example JMS configuration may be found under jbpm-ee-services-base/resources/jbpm-ee-jms.xml. jBPM-EE, at the time of writing, expects the queues to be available with the JNDI names “jms/JBPMCommandRequestQueue” as a JMS Queue and “jms/JBPMCommandResponseQueue” as a JMS Topic.
 
 Instructions may be found in the [EAP Administration and Configuration Guide](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-Configuration.html).
