@@ -1,4 +1,4 @@
-The ideal situation for user group configuration for jBPM is to use LDAP. In its default state, jBPM-EE uses a properties file to define users and their associated groups. Though this simplifies testing, it is not meant for a production environment. 
+The ideal situation for user group configuration for jBPM is to use LDAP. During the development of your application, a file based configuration may be used to simplify development.
 
 ####LDAP Configuration####
 To set jBPM to utilize LDAP, a system property called `jbpm.ee.user.group.callback.ldap.properties` must be set in the server configuration.  
@@ -42,6 +42,8 @@ ldap.entity.id.dn=true
 There is also a sample LDIF file included with the name of `/jbpm-ee-services-base/resources/jbpm.ee.export.ldif` to demonstrate the basic structure of your LDAP Directory Server DIT.  Please note that there must be an LDAP group with name **Administrators** along with an **Administrator** user belonging to that group.
 
 ####File Based Configuration####
+In file based configuration, jBPM-EE uses a properties file to define users and their associated groups. This can be used during development to simplify testing, it is not meant for a production environment. 
+
 To set jBPM to utilize a properties file, a system property called `jbpm.ee.user.group.callback.file.properties` must be set in the server configuration.  
 
 For more information on system properties please refer to [the documentation](https://community.jboss.org/wiki/JBossAS7SystemProperties). For the most basic configuration, please refer to the example below.
