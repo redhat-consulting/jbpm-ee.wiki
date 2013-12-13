@@ -8,14 +8,14 @@ For more information on system properties please refer to [the documentation](ht
 ```
 <system-properties>
         <property name="jbpm.ee.user.group.callback.ldap.properties" value="/path/to/jbpm.user.info.properties"/>
-    </system-properties>
+</system-properties>
 ```
 
 Please note that the value of the `jbpm.ee.user.group.callback.ldap.properties` property must point to an existing properties file. A sample of the properties file is located in `/jbpm-ee-services-base/resources/jbpm.user.info.properties`.
 
 The contents of this file should conform to the **Section 13.2.5.1.1. User information retrieved from LDAP server* of the [Human Tasks Documentation](http://docs.jboss.org/jbpm/v5.3/userguide/ch.human-tasks.html#d0e5297).
 
-```
+```text
 #ldap.bind.user=
 #ldap.bind.pwd=
 
@@ -49,7 +49,7 @@ For more information on system properties please refer to [the documentation](ht
 ```
 <system-properties>
         <property name="jbpm.ee.user.group.callback.file.properties" value="/path/to/usergroup.properties"/>
-    </system-properties>
+</system-properties>
 ```
 
 Please note that the value of the `jbpm.ee.user.group.callback.file.properties` property must point to an existing properties file. A sample of the properties file is located in `/jbpm-ee-services-base/resources/usergroup.properties`. The contents of the file are shown below.
