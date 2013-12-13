@@ -1,11 +1,11 @@
 The jBPM-EE project provides a common framework to promote standard interactions with jBPM 6 within an enterprise environment.
 
-* [jBPM-EE Users Guide](/redhat-consulting/jbpm-ee/wiki/jBPM-EE-Users-Guide)
-* [Getting Started](/redhat-consulting/jbpm-ee/wiki/Getting-Started)
-  * [Embedded Mode](/redhat-consulting/jbpm-ee/wiki/Embedded-Mode)
-  * [Standalone Modes](/redhat-consulting/jbpm-ee/wiki/Standalone-Modes)
-* [Transactions](/redhat-consulting/jbpm-ee/wiki/Transactions)
-* [Timers](/redhat-consulting/jbpm-ee/wiki/Timers)
+* [Users Guide](https://github.com/redhat-consulting/jbpm-ee/wiki/Users-Guide)
+* [Getting Started](https://github.com/redhat-consulting/jbpm-ee/wiki/Getting-Started)
+  * [Embedded Mode](https://github.com/redhat-consulting/jbpm-ee/wiki/Embedded-Mode)
+  * [Standalone Modes](https://github.com/redhat-consulting/jbpm-ee/wiki/Standalone-Modes)
+* [Transactions](https://github.com/redhat-consulting/jbpm-ee/wiki/Transactions)
+* [Timers](https://github.com/redhat-consulting/jbpm-ee/wiki/Timers)
 
 ####Tutorials####
 * [Tutorial 1: mySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
