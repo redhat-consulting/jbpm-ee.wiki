@@ -15,7 +15,3 @@ The following diagram describes that when using REST and SOAP interfaces, the tr
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process3.png|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=80px|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px|align=center]]
-
-###Knowledge Sessions###
-
-A session is the runtime interface to interact with the engine.  Session can be in memory or persisted.  jBPM-EE leverages a per-process-instance session strategy.
