@@ -136,9 +136,7 @@ Note: Additional facts may be inserted during a process’s Service and Script T
 
 ####4.10 LDAP####
 
-In its default state, jBPM-EE uses a properties file to define users and their associated groups. Though this simplifies testing, it is not meant for a production environment. To set jBPM to utilize LDAP, org.jbpm.ee.services.ejb.startup.ResourceManagerBean must have its getUserGroupCallback() function modified to return a new JAASUserGroupCallbackImpl(). This will instruct jBPM to utilize the Java Security Context of the calling function when interacting with users and groups.
-
-JBoss must be configured to provide LDAP as a security domain. In addition, the various EJBs, REST, and SOAP services must, additionally, be modified to utilize this security domain. Additional details can be found in the next section.
+The ideal situation for user group configuration for jBPM is to use LDAP. During the development of your application, a file based configuration may be used to simplify development. For more information please refer to [User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration).
 
 ####4.11 Security####
 
