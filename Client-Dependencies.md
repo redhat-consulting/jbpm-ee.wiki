@@ -3,19 +3,20 @@ There is a minimal set of dependencies that the Remote and Embedded configuratio
 ####Remote####
 
 ```
-commons-lang:commons-lang:jar:2.6:compile
-org.jbpm.jbpm-ee:jbpm-ee-client-remote:jar:1.0.0-SNAPSHOT:compile
-org.jbpm.jbpm-ee:jbpm-ee-client-ws:jar:1.0.0-SNAPSHOT:compile
-org.drools:drools-core:jar:6.0.0.Final:compile
+commons-lang:commons-lang:jar:2.6
+org.jbpm.jbpm-ee:jbpm-ee-client-remote:jar:1.0.0-SNAPSHOT
+org.jbpm.jbpm-ee:jbpm-ee-client-ws:jar:1.0.0-SNAPSHOT
+org.drools:drools-core:jar:6.0.0.Final
 ```
 
+Please note that `org.jbpm.jbpm-ee:jbpm-ee-client-ws:jar:1.0.0-SNAPSHOT:compile` is only needed if you are accessing the API via ReST or SOAP protocols. Similarly, `org.jbpm.jbpm-ee:jbpm-ee-client-remote:jar:1.0.0-SNAPSHOT' is only needed if you are accessing the API via remote EJB interface.
 
 
 ####Embedded####
 
 ```
-org.kie:kie-api:jar:6.0.0.Final:provided
-org.kie.remote:kie-services-client:jar:6.0.0.Final:provided
-commons-lang:commons-lang:jar:2.6:compile
-org.jbpm.jbpm-ee:jbpm-ee-client-local:jar:1.0.0-SNAPSHOT:provided
+org.kie:kie-api:jar:6.0.0.Final
+org.kie.remote:kie-services-client:jar:6.0.0.Final
+commons-lang:commons-lang:jar:2.6
+org.jbpm.jbpm-ee:jbpm-ee-client-local:jar:1.0.0-SNAPSHOT
 ```
