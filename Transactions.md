@@ -18,26 +18,4 @@ The following diagram describes that when using REST and SOAP interfaces, the tr
 
 ###Knowledge Sessions###
 
-A session is the runtime interface to interact with the engine.  Session can be in memory or persisted.  A session loads process instances on the fly.  By default, there are no process instances in a session, they are all loaded on demand.  A workflow does not have to be completed or resumed from the session that it was started.  There are 2 commonly used strategies: **session per request**, and **session per process instance**.
-
-####Session per Request####
-If your session does not contain any state and you do not use any timers, you can just instantiate a session on request and dispose it afterwards.  Session management is fairly simple, just create and dispose every time.
-
-####Session per Process Instance####
-If your session contains state or you are using timers, you can just instantiate a session when you start a workflow and dispose it after the workflow is completed.  You can have the same session active on multiple nodes if you want.  This means however that there is a risk of conflicting commits.  When you use a specific session per process instance, the chance of having multiple requests coming in for the same process instance is generally low.  When multiple session of the same instance try to commit at the same time, the first one will commit and all others will throw exception.  When timer is involved, Red Hat recommendation is to delegate those timers to an external component such as quartz scheduler.
-
-In memory sessions can be disposed by call ksession.dispose().  Persisted sessions must be disposed of outside transaction, meaning that a transaction must be committed/rolled back before a session may be disposed.  Red Hat onsite engineer has developed a re-useable CMTDisposeCommand class for disposing of a ksession after a transaction is completed.
-
-```java
-        //ksession.dispose();
-        CMTDisposeCommand disposeCommand = new CMTDisposeCommand();
-        disposeCommand.setTransactionManager(transactionManager);
-        disposeCommand.setStatefulKnowledgeSession(ksession);
-        ksession.execute(disposeCommand);
-```
-
-CMTDisposeCommand complies with JTA.
-
-The creation of Knowledge Sessions is designed to be inexpensive with regard to performance. 
-Red Hat recommends getting a StatefulKnowledgeSession via a BRMS Facade, see AbstractBRMSManager.java inside brms-facade.zip.  This approach ensures no change to existing code when BAM report logger is added.
-
+A session is the runtime interface to interact with the engine.  Session can be in memory or persisted.  jBPM-EE leverages a per-process-instance session strategy.
