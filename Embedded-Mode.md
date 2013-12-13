@@ -2,7 +2,7 @@ jBPM-EE can be embedded with your application as a single deployable by leveragi
 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/deployment-architecture/embedded.png|height=400px|align=center]]
 
-**Why is embedded mode the preferred method of integration?**
+**Details of the Approach**
 * Because the jBPM-EE services are contained within the same deployable as your application, this approach does not require Java serialization, which makes it the fastest approach.
 * The jBPM-EE services all leverage `@Required` [EJB Transaction annotations](http://docs.oracle.com/javaee/6/api/javax/ejb/TransactionAttributeType.html).
   * This ensures that the jBPM-EE services are executed within a transaction.
