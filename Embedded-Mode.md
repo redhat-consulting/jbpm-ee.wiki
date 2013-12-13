@@ -1,4 +1,4 @@
-jBPM-EE can be embedded with your application as a single deployable by leveraging Enterprise Archives (EAR) format.  This approach is preferred when integrating with jBPM.  When leveraging this approach, your application can take advantage of `@EJB` and `@Inject` annotations to integrate the jBPM services into your application!
+jBPM-EE can be embedded with your application as a single deployable by leveraging Enterprise Archives (EAR) format.  When leveraging this approach, your application can take advantage of `@EJB` and `@Inject` annotations to integrate the jBPM services into your application!
 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/deployment-architecture/embedded.png|height=400px|align=center]]
 
