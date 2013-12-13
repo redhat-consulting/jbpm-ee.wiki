@@ -39,10 +39,10 @@ By default, jBPM-EE is configured to:
 * jBPM-EE is preconfigured to leverage 25 execution threads for the Quartz jobs
   * `org.quartz.threadPool.threadCount = 25`
 * jBPM-EE requires two datasources be provided for Quartz: an XA and non-XA datasource, registered to:
-  * XA JNDI: jdbc/jbpm-timers-xa
-     * `org.quartz.dataSource.jbpmDS.jndiURL=jdbc/jbpm-timers-xa`
-  * Non-XA JNDI: jdbc/jbpm-timers-non-xa
-     * `org.quartz.dataSource.jbpmDSNoTx.jndiURL=jdbc/jbpm-timers-non-xa`
+  * XA JNDI: java:/jdbc/jbpm-timers-xa
+     * `org.quartz.dataSource.jbpmDS.jndiURL=java:/jdbc/jbpm-timers-xa`
+  * Non-XA JNDI: java:/jdbc/jbpm-timers-non-xa
+     * `org.quartz.dataSource.jbpmDSNoTx.jndiURL=java:/jdbc/jbpm-timers-non-xa`
 * jBPM-EE is preconfigured to support clustering
   * `org.quartz.jobStore.isClustered = true`
 
