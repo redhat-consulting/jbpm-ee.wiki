@@ -3,7 +3,7 @@ jBPM-EE can also be collocated within the same Java EE Application Server, but n
 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/deployment-architecture/collocated.png|height=400px|align=center]]
 
-**Why is collocated-standalone mode the next-best method of integration?**
+**Deployment Details**
 * Because the jBPM-EE services are contained within the same server, there is no network-latency between the Custom Application and the jBPM Services. 
 * The jBPM-EE services all leverage `@Required` [EJB Transaction annotations](http://docs.oracle.com/javaee/6/api/javax/ejb/TransactionAttributeType.html).
   * This ensures that the jBPM-EE services are executed within a transaction.
