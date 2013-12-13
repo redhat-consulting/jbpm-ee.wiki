@@ -4,5 +4,5 @@ The following patterns can be used when integrating jBPM-EE with your applicatio
 | Approach        | In-VM           | Remote Integration  |  Coordinated Transactions |
 | ------------- |:-------------:| -----:| --------:|
 | Embedded      | X |  |  X |
-| Collocated Standalone      | X      |   $12 |
+| Collocated Standalone      | X      |   X | X |
 | Remote Standalone |    |    $1 |
