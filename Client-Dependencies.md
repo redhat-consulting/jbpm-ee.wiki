@@ -8,7 +8,7 @@ org.jbpm.jbpm-ee:jbpm-ee-client-ws:jar:1.0.0-SNAPSHOT
 org.drools:drools-core:jar:6.0.0.Final
 ```
 
-####Standalone (Remore EJB)####
+####Standalone (Remote EJB)####
 ```
 commons-lang:commons-lang:jar:2.6
 org.jbpm.jbpm-ee:jbpm-ee-client-remote:jar:1.0.0-SNAPSHOT
