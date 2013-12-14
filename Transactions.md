@@ -27,9 +27,9 @@ The following diagram describes what happens when an exception occurs while exec
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process2.png|align=center]]
 
 ###The Process###
-* The Customer Application calls into the JBPM-EE Services executing the TaskService.complete(...) method, completing the Task Instance.
-* The process instance moves forward to the Custom Handler.
-* An exception occurs in Custom Handler.
+1. The Customer Application calls into the JBPM-EE Services executing the TaskService.complete(...) method, completing the Task Instance.
+2. The process instance moves forward to the Custom Handler.
+3. An exception occurs in Custom Handler.
 
 ###Process State###
 * When the exception occurs, "Transaction 2" is marked for Rollback.
@@ -40,6 +40,7 @@ The following diagram describes what happens when an exception occurs while exec
 
 
 ##Failure Case - Timers##
+The following diagram describes the 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process3.png|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=80px|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px|align=center]]
