@@ -36,7 +36,7 @@ The following diagram describes what happens when an exception occurs while exec
 * The calling thread which executed TaskService.complete(...) will be thrown an exception by the jBPM-EE Services.
 * If the calling thread is utilizing the jBPM-EE EJB Local or Remote interfaces and its calls participated in a transaction, the main transaction will be rolled back.
 * If the calling thread is utilizing the jBPM-EE REST or SOAP interfaces and it's calls participated in a transaction, the calling application will need to handle the thrown exception and coordination with it's own transaction.
-* After the transactions are rolled back due to the exception, the process instance will again be waiting for signaling at the Human Task.  Moving the process forward would require another call to TaskService.complete(...).
+* After the transactions are rolled back due to the exception, the process instance will no longer be in memory, and the state of the process will be waiting, again, on the "Human Task" node.  Moving the process forward would require another call to TaskService.complete(...).
 
 
 ##Failure Case - Timers##
