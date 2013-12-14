@@ -13,6 +13,8 @@ The following diagram describes that when using REST and SOAP interfaces, the tr
 The following diagram describes the transactions required to complete the workflow.  Note that in the example, there are three transactions, each moving the process forward.  
 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process1.png|align=center]]
+
+
 ####The Process####
 * The "Start Process Instance" transaction (Transaction 1) will start the process and move it to the Human Task "String Input".  The caller to ProcessService.startProcess(...) will block until the process instance moves to the first point in which it can no longer move forward, which in this example is the "Human Task".
 * The "Human Task" transaction (Transaction 2) occurs when the user completes the task, moving the process forward, crossing over the custom work item handler and script nodes, and to the timer.  The caller to TaskService.complete(...) will block until the process moves to the first point in which it can no longer move forward, in this case the "Timer" node.
@@ -56,5 +58,10 @@ The following diagram helps to illustrate the case in which an exception occurs 
 * After the transaction is rolled back due to the exception, the process instance will no longer be in memory.  The state of the process instance will be waiting at the Timer node.  The timer service will immediately see that the Timer needs to be executed, and retry execution.  
 * The Timer Service will retry the process 5 times by default before marking the Timer as invalid.
 
-[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=100px|align=center]]
-[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px|align=center]]
+
+##Failure Scenario - Calling Application##
+The following diagrams describe the failure scenario when an application first makes calls into jBPM and then has a failure in its own application code.
+
+1. [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=100px|align=center]]
+2. [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process1.png|align=center]]
+3. [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px|align=center]]
