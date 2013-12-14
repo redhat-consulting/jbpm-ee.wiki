@@ -1,4 +1,4 @@
-Discussion of transaction scope between REST, Soap, JMS, and EJB.
+Discussion of transaction scope between REST, SOAP, JMS, and EJB.
 
 ## Distributed Transactions with Local and Remote EJBs
 The following diagram describes that when using the EJB interfaces (Local and Remote), the JTA transaction started by your application will be assumed and continued by jBPM.  jBPM will participate in that transaction.  If jBPM encounters an exception, the calling transaction will be rolled back.  If the application encounters an exception after calling jBPM, the jBPM transaction will subsequently be rolled back.
@@ -11,9 +11,15 @@ The following diagram describes that when using REST and SOAP interfaces, the tr
 
 ## Failure Scenarios
 The following diagram describes the transactions required to complete the workflow.  Note that in the example, there are three transactions, each moving the process forward.  
+
+####The Process####
 * The "start process" transaction (Transaction 1) will start the process and move it to the Human Task "String Input".
 * The "Human Task" transaction (Transaction 2) occurs when the user completes the task, moving the process forward, crossing over the custom work item handler and script nodes, and to the timer.
-* The "Timer" transaciton
+* The "Timer" transaction (Transaction 3) occurs when the timer executes after a delay.  
+
+####Process State####
+* In between the transactions, the process state is "dehydrated", written to the database.
+
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process1.png|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process2.png|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process3.png|align=center]]
