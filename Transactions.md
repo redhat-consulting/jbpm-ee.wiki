@@ -22,16 +22,16 @@ The following diagram describes the transactions required to complete the workfl
 * In between the transactions, the process state is "dehydrated", written to the database.
 * The application server memory during the "dehydrated" periods do not contain the process instance data.
 
-###Failure Case 1###
+##Failure Case - External Signals##
 The following diagram describes what happens when an exception occurs while execution is being triggered by an external application.  In this example, the Customer Application calls into the TaskService.complete(...) method, completing a task and moving it forward. 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process2.png|align=center]]
 
-####The Process####
+###The Process###
 * The Customer Application calls into the JBPM-EE Services leveraging the TaskService.complete(...) method, completing the Task Instance.
 * The process instance moves forward to the Custom Handler.
 * An exception occurs in Custom Handler.
 
-####Process State####
+###Process State###
 * When the exception occurs, "Transaction 2" is marked for Rollback.
 * The calling thread which executed TaskService.complete(...) will be thrown an exception by the jBPM-EE Services.
 * If the calling thread is leveraging the jBPM-EE EJB Local or Remote interfaces and it's calls participated in a transaction, the main transaction will be rolled back.
