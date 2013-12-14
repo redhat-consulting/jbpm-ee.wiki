@@ -62,14 +62,17 @@ The following diagram helps to illustrate the case in which an exception occurs 
 ##Failure Scenario - Calling Application##
 The following diagrams describe the failure scenario when an application first makes calls into jBPM and then has a failure in its own application code.
 
-**Step 1**:
+####Step 1####
 The Customer Application starts a JTA transaction, then writes data to its own database.
+
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=100px]]
 
-**Step 2**:
+####Step 2####
 The Customer Application calls ProcessService.startProcess(...), starting a process instance.
+
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process1.png]]
 
-**Step 3**:
+####Step 3####
 The Customer Application makes an internal call which throws a Runtime Exception.
+
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px]]
