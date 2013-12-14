@@ -46,14 +46,14 @@ The following diagram helps to illustrate the case in which an exception occurs 
 ###The Process###
 1. The Timer Service identifies a timer is ready to fire.
 2. The Timer Service begins a Transaction.
-3. The Timer Service hydrates the Process Instance from the database.
-4. The Timer Service signals the Process Instance to leave the Timer node.
-5. The Process Instance moves to the Script tag, and then forward to the Custom Handler.
+3. The Timer Service hydrates the process instance from the database.
+4. The Timer Service signals the process instance to leave the Timer node.
+5. The process instance moves to the Script tag, and then forward to the Custom Handler.
 6. The Custom Handler Throws an Exception.
 
 ###Process State###
 * The Transaction started by the Timer Service is marked for rollback.
-* After the transaction is rolled back due to the exception, the Process Instance will no longer be in memory.  The state of the Process Instance will be waiting at the Timer node.  The timer service will immediately see that the Timer needs to be executed, and retry execution.  
+* After the transaction is rolled back due to the exception, the process instance will no longer be in memory.  The state of the process instance will be waiting at the Timer node.  The timer service will immediately see that the Timer needs to be executed, and retry execution.  
 * The Timer Service will retry the process 5 times by default before marking the Timer as invalid.
 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=80px|align=center]]
