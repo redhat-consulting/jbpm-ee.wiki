@@ -17,7 +17,7 @@ org.jbpm.jbpm-ee:jbpm-ee-client-remote:jar:1.0.0-SNAPSHOT
 org.drools:drools-core:jar:6.0.0.Final
 ```
 
-####Standalone (ReST, SOAP)####
+####Standalone (REST, SOAP)####
 
 ```
 commons-lang:commons-lang:jar:2.6
