@@ -11,7 +11,7 @@ There are five topics which Red Hat will cover in this report
 
 The jBPM-EE Project is split up into a number of sub-projects:
 
-jbpm-ee-client – Classes and Interfaces for interacting with the jbpm-ee-services
+**jbpm-ee-client** – Classes and Interfaces for interacting with the jbpm-ee-services
 * local – Interfaces for local EJB
 * remote – Interfaces for remote EJB
 * ws – Interfaces for SOAP and REST
