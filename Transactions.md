@@ -12,6 +12,7 @@ The following diagram describes that when using REST and SOAP interfaces, the tr
 ## Failure Scenarios
 The following diagram describes the transactions required to complete the workflow.  Note that in the example, there are three transactions, each moving the process forward.  
 
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process1.png|align=center]]
 ####The Process####
 * The "Start Process Instance" transaction (Transaction 1) will start the process and move it to the Human Task "String Input".  The caller to ProcessService.startProcess(...) will block until the process instance moves to the first point in which it can no longer move forward, which in this example is the "Human Task".
 * The "Human Task" transaction (Transaction 2) occurs when the user completes the task, moving the process forward, crossing over the custom work item handler and script nodes, and to the timer.  The caller to TaskService.complete(...) will block until the process moves to the first point in which it can no longer move forward, in this case the "Timer" node.
@@ -20,8 +21,6 @@ The following diagram describes the transactions required to complete the workfl
 ####Process State####
 * In between the transactions, the process state is "dehydrated", written to the database.
 * The application server memory during the "dehydrated" periods do not contain the process instance data.
-
-[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process1.png|align=center]]
 
 ###Failure Case 1###
 The following diagram describes what happens when an exception occurs when execution is triggered by a calling application.  In this example, the Customer Application calls into the TaskService.complete(...) method, completing a task and moving it forward. 
