@@ -13,12 +13,15 @@ The following diagram describes that when using REST and SOAP interfaces, the tr
 The following diagram describes the transactions required to complete the workflow.  Note that in the example, there are three transactions, each moving the process forward.  
 
 ####The Process####
-* The "start process" transaction (Transaction 1) will start the process and move it to the Human Task "String Input".
-* The "Human Task" transaction (Transaction 2) occurs when the user completes the task, moving the process forward, crossing over the custom work item handler and script nodes, and to the timer.
-* The "Timer" transaction (Transaction 3) occurs when the timer executes after a delay.  
+* The "Start Process Instance" transaction (Transaction 1) will start the process and move it to the Human Task "String Input".  The caller to ProcessService.startProcess(...) will essentially block until the process moves to the first point in which the process can no longer move forward, which in this example is the "Human Task".
+* The "Human Task" transaction (Transaction 2) occurs when the user completes the task, moving the process forward, crossing over the custom work item handler and script nodes, and to the timer.  The caller to TaskService.complete(...) will block until the process moves to the first point in which it can no longer move forward, in this case the "Timer" node.
+* The "Timer" transaction (Transaction 3) occurs when the timer executes after a delay.  The "Timer" thread will control execution until the process moves to the first point in which it can no longer move forward, in this case the end node.
 
 ####Process State####
 * In between the transactions, the process state is "dehydrated", written to the database.
+* The application server memory during the "dehydrated" periods do not contain the process instance data.
+
+
 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process1.png|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process2.png|align=center]]
