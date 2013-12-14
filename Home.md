@@ -6,8 +6,15 @@ The jBPM-EE project provides a common framework to promote standard interactions
   * [Standalone Modes](https://github.com/redhat-consulting/jbpm-ee/wiki/Standalone-Modes)
 * [Transactions](https://github.com/redhat-consulting/jbpm-ee/wiki/Transactions)
 * [Timers](https://github.com/redhat-consulting/jbpm-ee/wiki/Timers)
+* User Group Configuration
+* Databases
+* Work Item Handlers
+* Client Dependencies
 
 ####Tutorials####
 * [Tutorial 1: mySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
 * [Tutorial 2: Sample Remote Project from Archetype](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype)
 * [Tutorial 3: Test Using SoapUI](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-3:-Test-Using-SoapUI)
+
+* Oracle Specific Configuration
+* Development FAQ
