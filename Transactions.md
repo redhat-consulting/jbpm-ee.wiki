@@ -34,13 +34,20 @@ The following diagram describes what happens when an exception occurs while exec
 ###Process State###
 * When the exception occurs, "Transaction 2" is marked for Rollback.
 * The calling thread which executed TaskService.complete(...) will be thrown an exception by the jBPM-EE Services.
-* If the calling thread is utilizing the jBPM-EE EJB Local or Remote interfaces and it's calls participated in a transaction, the main transaction will be rolled back.
+* If the calling thread is utilizing the jBPM-EE EJB Local or Remote interfaces and its calls participated in a transaction, the main transaction will be rolled back.
 * If the calling thread is utilizing the jBPM-EE REST or SOAP interfaces and it's calls participated in a transaction, the calling application will need to handle the thrown exception and coordination with it's own transaction.
-* After the transactions are rolled back due to the exception, the process will again be waiting for signaling at the Human Task.  Moving the process forward would require another call to TaskService.complete(...).
+* After the transactions are rolled back due to the exception, the process instance will again be waiting for signaling at the Human Task.  Moving the process forward would require another call to TaskService.complete(...).
 
 
 ##Failure Case - Timers##
-The following diagram describes the 
+The following diagram helps to illustrate the case in which an exception occurs while the calling thread is started by a jBPM Timer.
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process3.png|align=center]]
+
+###The Process###
+1. The Timer Service identifies a timer is ready to fire.
+2. The Timer Service hydrates the Process Instance from the database.
+3. The Timer Service signals the Process Instance to leave the Timer node.
+4. The Timer Service moves 
+
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=80px|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px|align=center]]
