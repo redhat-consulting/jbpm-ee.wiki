@@ -23,7 +23,7 @@ The following diagram describes the transactions required to complete the workfl
 * The application server memory during the "dehydrated" periods do not contain the process instance data.
 
 ###Failure Case 1###
-The following diagram describes what happens when an exception occurs when execution is triggered by a calling application.  In this example, the Customer Application calls into the TaskService.complete(...) method, completing a task and moving it forward. 
+The following diagram describes what happens when an exception occurs while execution is being triggered by an external application.  In this example, the Customer Application calls into the TaskService.complete(...) method, completing a task and moving it forward. 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process2.png|align=center]]
 
 ####The Process####
@@ -39,6 +39,7 @@ The following diagram describes what happens when an exception occurs when execu
 * After the transactions are rolled back due to the exception, the process will again be waiting for signaling at the Human Task.  Moving the process forward would require another call to TaskService.complete(...).
 
 
+##Failure Case - Timers##
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/process3.png|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=80px|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px|align=center]]
