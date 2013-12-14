@@ -56,5 +56,5 @@ The following diagram helps to illustrate the case in which an exception occurs 
 * After the transaction is rolled back due to the exception, the process instance will no longer be in memory.  The state of the process instance will be waiting at the Timer node.  The timer service will immediately see that the Timer needs to be executed, and retry execution.  
 * The Timer Service will retry the process 5 times by default before marking the Timer as invalid.
 
-
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx3.png|height=100px|align=center]]
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx4.png|height=100px|align=center]]
