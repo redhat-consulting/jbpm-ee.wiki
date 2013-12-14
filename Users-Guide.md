@@ -139,17 +139,7 @@ Note: Additional facts may be inserted during a process’s Service and Script T
 The ideal situation for user group configuration for jBPM is to use LDAP. During the development of your application, a file based configuration may be used to simplify development. For more information please refer to [User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration).
 
 ####4.11 Security####
-
-jBPM-EE is not secured out of the box as the services layer does not make assumptions on how it will be called nor its environment. Adding security, though simple, requires care and forethought. 
-
-As security is a broad topic, Red Hat provides comprehensive documentation for [EAP 6.1](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Security_Guide/index.html). 
-
-Required Modifications:
-
--   org.jbpm.ee.services.ejb.impl EJBs require the addition of @SecurityDomain. @RolesAllowed will also be required if requirements include the application only being accessible by users of a certain group. Documentation is available in the [EAP 6.1 security documentation](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Security_Guide/Use_EJB_Security_Annotations.html). The [EAP Quickstarts](https://github.com/jboss-developer/jboss-eap-quickstarts/tree/master/ejb-security-interceptors) also contain examples of utilizing JBoss’s security domain.
--   Though REST may be secured separately, RESTeasy will utilize the EJB delegate’s security restrictions.
--   org.jbpm.ee.services.ws SOAP implementation classes will require WS-Security Endpoint Configurations , detailed in the [WS-Security documentation](https://docs.jboss.org/author/display/JBWS/WS-Security?_sscc=t).
--   Deployment
+jBPM-EE expects authentication to occur within the calling application.  The jBPM-EE integration with LDAP is purely to resolve User and Group relationships.  Therefore, any calls into jBPM which require username do not require password, since authentication is expected to occur upstream.
 
 ####5.1 Datasource####
 
