@@ -16,5 +16,5 @@ The jBPM-EE project provides a common framework to promote standard interactions
 * [Tutorial 2: Sample Remote Project from Archetype](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype)
 * [Tutorial 3: Test Using SoapUI](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-3:-Test-Using-SoapUI)
 
-* Oracle Specific Configuration
-* Development FAQ
+* [Oracle Specific Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/Oracle-Specific-Configuration)
+* [Development FAQ](https://github.com/redhat-consulting/jbpm-ee/wiki/Development-FAQ)
