@@ -79,7 +79,7 @@ The Customer Application makes a call to its own internal API, which throws a Ru
 
 
 ###Local and Remote EJB Interfaces###
-With the Local and Remote EJB interfaces, the jBPM-EE Services execute in the same transaction as the calling thread.  In this case, that calling thread is within Customer Application, which already has a JTA transaction.  When the Customer Application, therefore, experiences an exception after calling the jBPM-EE Services, the Customer Application write in Step 1 and the jBPM Process Instance changes in Step 2 are both rolled back when the exception occurs in Step 3.
+With the Local and Remote EJB interfaces, the jBPM-EE Services execute in the same transaction as the calling thread.  In this case, that calling thread is within Customer Application, which already has a JTA transaction.  When the Customer Application, therefore, experiences an exception after calling the jBPM-EE Services, the Customer Application persistence in Step 1 and the jBPM Process Instance state change (moving from Start State to Human Task) in Step 2 are both rolled back when the exception occurs in Step 3.
 
 ###REST and SOAP Interfaces###
 In this case, the jBPM Process is not rolled back, because the jBPM-EE Services execute in a separate transaction from the calling application, Customer Application.  While the Customer Application's transaction is rolled back, the jBPM Process Instance has moved forward from the Start state to the Human Task.
