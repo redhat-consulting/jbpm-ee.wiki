@@ -150,6 +150,6 @@ For coordinated transaction support, Red Hat recommends the datasource be config
 
 ####5.2 JMS Queue####
 
-jBPM-EE, likewise, is JMS Queue agnostic. An example JMS configuration may be found under jbpm-ee-services-base/resources/jbpm-ee-jms.xml. jBPM-EE, at the time of writing, expects the queues to be available with the JNDI names “jms/JBPMCommandRequestQueue” as a JMS Queue and “jms/JBPMCommandResponseQueue” as a JMS Topic.
+jBPM-EE, likewise, is JMS Queue agnostic. An example JMS configuration may be found under jbpm-ee-services-base/resources/jbpm-ee-jms.xml. jBPM-EE, at the time of writing, expects the queues to be available with the JNDI names `jms/JBPMCommandRequestQueue` as a JMS Queue and `jms/JBPMCommandResponseQueue` as a JMS Topic.
 
 Instructions may be found in the [EAP Administration and Configuration Guide](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-Configuration.html).
