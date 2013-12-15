@@ -104,8 +104,8 @@ The EJB interceptor, should be statically defined (or defined as a singleton for
 
 ####4.4 Starting a Process####
 
-To start a process, the ProcessService requires kjar’s ReleaseId and the unique identifier for the process (defined within the process itself). Additionally, you may supply a Map\<String, Objects\> which will
-correspond to the process’s starting variables.  
+To start a process, the ProcessService requires kjar’s ReleaseId and the unique identifier for the process (defined within the process itself). Additionally, you may supply a `Map\<String, Objects\>` which will
+correspond to the process’s starting variables.  **All objects passed through the Map must be serializable.**
 
 The startProcess functions return a ProcessInstance object, which details the process’s current state and its ID. The ID is used to further interact with the process.
 
