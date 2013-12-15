@@ -5,6 +5,7 @@ The following patterns can be used when integrating jBPM-EE with your applicatio
 | ------------- |:-------------:| -----:| --------:|
 | Embedded (Local EJB)      | X |  |  X |
 | Collocated Standalone (Remote EJB)      | X      |   X | X |
+| Remote Standalone (Remote EJB)      | X      |   X | X |
 | Remote Standalone (REST) |    |    X | |
 | Remote Standalone (SOAP) |    |    X | |
 | Embedded & Standalone (JMS)      |       |   X |  |
