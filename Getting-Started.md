@@ -4,8 +4,8 @@ The following patterns can be used when integrating jBPM-EE with your applicatio
 | Approach        | In-VM           | Remote Integration  |  Coordinated Transactions |
 | ------------- |:-------------:| -----:| --------:|
 | [Embedded (Local EJB)](Embedded-Mode)      | X |  |  X |
-| Collocated Standalone (Remote EJB)      | X      |   X | X |
-| Remote Standalone (Remote EJB)      | X      |   X | X |
-| Remote Standalone (REST) |    |    X | |
-| Remote Standalone (SOAP) |    |    X | |
+| [Collocated Standalone (Remote EJB)](Standalone-Modes)      | X      |   X | X |
+| [Remote Standalone (Remote EJB)](Standalone-Modes)      | X      |   X | X |
+| [Remote Standalone (REST)](Standalone-Modes) |    |    X | |
+| [Remote Standalone (SOAP)](Standalone-Modes) |    |    X | |
 | Embedded & Standalone (JMS)      |       |   X |  |
