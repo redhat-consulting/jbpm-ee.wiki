@@ -2,8 +2,11 @@ The jBPM-EE project provides a common framework to promote standard interactions
 
 * [Users Guide](https://github.com/redhat-consulting/jbpm-ee/wiki/Users-Guide)
 * [Getting Started](https://github.com/redhat-consulting/jbpm-ee/wiki/Getting-Started)
-  * [Embedded Mode](https://github.com/redhat-consulting/jbpm-ee/wiki/Embedded-Mode)
-  * [Standalone Modes](https://github.com/redhat-consulting/jbpm-ee/wiki/Standalone-Modes)
+  * Synchronous
+    * [Embedded Mode](https://github.com/redhat-consulting/jbpm-ee/wiki/Embedded-Mode)
+    * [Standalone Modes](https://github.com/redhat-consulting/jbpm-ee/wiki/Standalone-Modes)
+  * Asynchronous
+    * [JMS Mode](https://github.com/redhat-consulting/jbpm-ee/wiki/JMS-Modes)
 * [Transactions](https://github.com/redhat-consulting/jbpm-ee/wiki/Transactions)
 * [Timers](https://github.com/redhat-consulting/jbpm-ee/wiki/Timers)
 * [User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration)
