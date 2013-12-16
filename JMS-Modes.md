@@ -6,7 +6,7 @@ jBPM-EE offers APIs for interacting with jBPM asynchronously.  jBPM-EE provides 
 Pictured in the diagram below, the calling application interacts with the AsyncCommandExecutor bean, which transparently queues commands via JMS.  
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx5.png|height=400px|align=center]]
 
-The `execute` method returns a UUID which can then be used with the `pollResponse` to asynchronously poll for a response.
+The `AsyncCommandExecutor` service provides a `execute` method, which returns a UUID.  The `pollResponse` method may be used to asynchronously poll for a response.  The `AsyncCommandExecutor` accepts all standard jBPM Command objects.
 
 
 
