@@ -1,6 +1,6 @@
 jBPM-EE offers APIs for interacting with jBPM asynchronously.  jBPM-EE provides Local and Remote EJB interfaces for interacting with jBPM asynchronously.  This approach can be valuable when kicking off or modifying workflow state in bulk.  Both Local and Remote provide the same methods.  
 
-**Note:** The jBPM Asynchronous Modes are provided for limited, bulk exeuction use cases.  It is recommended to leverage the Synchronous APIs for the 99% use case, especially in situations that require responses.  The Synchronous model is easier for developers to interact with, provides distributed, coordinated transactions with the calling application.
+**Note:** The jBPM Asynchronous Modes are provided for limited, bulk exeuction use cases.  It is recommended to leverage the Synchronous APIs for the 99% use case, especially in situations that require responses.  The Synchronous model is easier for developers to interact with and provides distributed, coordinated transactions with the calling application.
 
 * Local EJB Interface: `org.jbpm.ee.services.ejb.local.AsyncCommandExecutorLocal`
 * Remote EJB Interface: `org.jbpm.ee.services.ejb.remote.AsyncCommandExecutorRemote`
