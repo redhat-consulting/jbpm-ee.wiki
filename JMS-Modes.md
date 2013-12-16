@@ -29,4 +29,32 @@ org.drools.core.command.runtime.process.StartProcessCommand
 org.drools.core.command.runtime.process.StartProcessInstanceCommand
 ```
 
-
+###Task Commands###
+```
+org.jbpm.services.task.commands.ActivateTaskCommand
+org.jbpm.services.task.commands.AddTaskCommand
+org.jbpm.services.task.commands.ClaimNextAvailableTaskCommand
+org.jbpm.services.task.commands.ClaimTaskCommand
+org.jbpm.services.task.commands.CompleteTaskCommand
+org.jbpm.services.task.commands.DelegateTaskCommand
+org.jbpm.services.task.commands.ExitTaskCommand
+org.jbpm.services.task.commands.FailTaskCommand
+org.jbpm.services.task.commands.ForwardTaskCommand
+org.jbpm.services.task.commands.GetAttachmentCommand
+org.jbpm.services.task.commands.GetContentCommand
+org.jbpm.services.task.commands.GetTaskAssignedAsBusinessAdminCommand
+org.jbpm.services.task.commands.GetTaskAssignedAsPotentialOwnerCommand
+org.jbpm.services.task.commands.GetTaskByWorkItemIdCommand
+org.jbpm.services.task.commands.GetTaskCommand
+org.jbpm.services.task.commands.GetTasksByProcessInstanceIdCommand
+org.jbpm.services.task.commands.GetTasksByStatusByProcessInstanceIdCommand
+org.jbpm.services.task.commands.GetTasksByVariousFieldsCommand
+org.jbpm.services.task.commands.GetTasksOwnedCommand
+org.jbpm.services.task.commands.NominateTaskCommand
+org.jbpm.services.task.commands.ReleaseTaskCommand
+org.jbpm.services.task.commands.ResumeTaskCommand
+org.jbpm.services.task.commands.SkipTaskCommand
+org.jbpm.services.task.commands.StartTaskCommand
+org.jbpm.services.task.commands.StopTaskCommand
+org.jbpm.services.task.commands.SuspendTaskCommand
+```
