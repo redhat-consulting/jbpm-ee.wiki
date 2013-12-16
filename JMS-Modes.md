@@ -1,10 +1,12 @@
-jBPM-EE offers APIs for interacting with jBPM asynchronously.  jBPM-EE provides Local and Remote EJB interfaces for interacting with jBPM asynchronously.  This approach can be valuable when kicking off or modifying workflow state in bulk.
+jBPM-EE offers APIs for interacting with jBPM asynchronously.  jBPM-EE provides Local and Remote EJB interfaces for interacting with jBPM asynchronously.  This approach can be valuable when kicking off or modifying workflow state in bulk.  Both Local and Remote provide the same methods.
 
 * Local EJB Interface: `org.jbpm.ee.services.ejb.local.AsyncCommandExecutorLocal`
 * Remote EJB Interface: `org.jbpm.ee.services.ejb.remote.AsyncCommandExecutorRemote`
 
-Pictured in the diagram below, the jBPM-EE Command Executor 
+Pictured in the diagram below, the calling application interacts with the AsyncCommandExecutor bean, which transparently queues commands via JMS.  
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx5.png|height=400px|align=center]]
+
+The `execute` method returns a UUID which can then be used with the `pollResponse` to asynchronously poll for a response.
 
 
 
