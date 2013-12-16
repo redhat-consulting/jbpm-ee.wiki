@@ -6,7 +6,7 @@ The jBPM-EE project provides a common framework to promote standard interactions
     * [Embedded Mode](https://github.com/redhat-consulting/jbpm-ee/wiki/Embedded-Mode)
     * [Standalone Modes](https://github.com/redhat-consulting/jbpm-ee/wiki/Standalone-Modes)
   * Asynchronous
-    * [JMS Mode](https://github.com/redhat-consulting/jbpm-ee/wiki/JMS-Modes)
+    * [Asynchronous Mode](https://github.com/redhat-consulting/jbpm-ee/wiki/JMS-Modes)
 * [Transactions](https://github.com/redhat-consulting/jbpm-ee/wiki/Transactions)
 * [Timers](https://github.com/redhat-consulting/jbpm-ee/wiki/Timers)
 * [User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration)
