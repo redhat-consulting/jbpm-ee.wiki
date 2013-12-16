@@ -8,7 +8,10 @@ Pictured in the diagram below, the calling application interacts with the AsyncC
 
 The `AsyncCommandExecutor` service provides a `execute` method, which returns a unique request identifier.  The `pollResponse` method may be used to asynchronously poll for a response to the request, provided the unique request identifier.  The `AsyncCommandExecutor` accepts all standard jBPM Command objects.
 
-###Process Commands###
+Below are examples of Command objects that may be used with the AsyncCommandExecutor.
+
+###Process Instance Commands###
+Provides command operations to interact with Process Instances.
 ```
 org.drools.core.command.runtime.process.AbortProcessInstanceCommand
 org.drools.core.command.runtime.process.AbortWorkItemCommand
@@ -30,6 +33,7 @@ org.drools.core.command.runtime.process.StartProcessInstanceCommand
 ```
 
 ###Task Commands###
+Provides command operations to interact with Process Instance Tasks.
 ```
 org.jbpm.services.task.commands.ActivateTaskCommand
 org.jbpm.services.task.commands.AddTaskCommand
