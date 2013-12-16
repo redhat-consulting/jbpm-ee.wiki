@@ -1,2 +1,1 @@
-
-[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/deployment-architecture/embedded.png|height=400px|align=center]]
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/transactions/tx5.png|height=400px|align=center]]
