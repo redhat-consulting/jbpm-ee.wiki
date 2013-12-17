@@ -1,7 +1,7 @@
 Within Enterprise deployments, user & group configuration is most often setup to resolve from LDAP. During the development of your application, a file based configuration may be used to simplify development.  
 
-* [LDAP Based Configuration](/#ldap-based-configuration)
-* [File Based Configuration](/#file-based-configuration)
+* [LDAP Based Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration#ldap-based-configuration)
+* [File Based Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration#file-based-configuration)
 
 ####LDAP Based Configuration####
 To set jBPM to utilize LDAP, a system property called `jbpm.ee.user.group.callback.ldap.properties` must be set in the server configuration.  
