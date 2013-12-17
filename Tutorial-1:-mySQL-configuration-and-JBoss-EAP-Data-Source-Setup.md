@@ -31,7 +31,7 @@ mysql -u jbpm -p jbpm-timers
 Download and import quartz ddl into jbpm-timers
 [Download quartz v. 1.8.6](http://quartz-scheduler.org/downloads)
 ```
-mysql -u jbpm -p jbpm-timers < quartz/docs/dbTables/tables_mysql.sql
+mysql -u jbpm -p jbpm-timers < quartz/docs/dbTables/tables_mysql_innodb.sql
 ```
 If you completed all the tasks so for, you should have a mysql user 'jbpm' with password 'jbpm' and two databases, jbpm, and `jbpm-timers`, and the jbpm user will have administrative access to the two databases. The last statement imports the database objects that quartz needs to work properly.
 
