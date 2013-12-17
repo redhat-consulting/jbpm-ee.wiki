@@ -1,9 +1,9 @@
 Within Enterprise deployments, user & group configuration is most often setup to resolve from LDAP. During the development of your application, a file based configuration may be used to simplify development.  
 
-* [LDAP](#LDAP-Configuration)
-* [File](#File-Configuration)
+* [LDAP Based Configuration](#ldap-based-configuration)
+* [File Based Configuration](#file-based-configuration)
 
-####LDAP Configuration####
+####LDAP Based Configuration####
 To set jBPM to utilize LDAP, a system property called `jbpm.ee.user.group.callback.ldap.properties` must be set in the server configuration.  
 
 For more information on system properties please refer to [the documentation](https://community.jboss.org/wiki/JBossAS7SystemProperties). For the most basic configuration, please refer to the example below.
