@@ -1,4 +1,7 @@
-The ideal situation for user group configuration for jBPM is to use LDAP. During the development of your application, a file based configuration may be used to simplify development.
+Within Enterprise deployments, user & group configuration is most often setup to resolve from LDAP. During the development of your application, a file based configuration may be used to simplify development.  
+
+* [LDAP](#LDAP-Configuration)
+* [File](#File-Configuration)
 
 ####LDAP Configuration####
 To set jBPM to utilize LDAP, a system property called `jbpm.ee.user.group.callback.ldap.properties` must be set in the server configuration.  
