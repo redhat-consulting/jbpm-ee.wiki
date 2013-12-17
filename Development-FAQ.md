@@ -64,14 +64,18 @@ Caused by: <b>java.lang.IllegalArgumentException: number of transferred bytes ca
 5. Re-import the mysql specific ddl into jbpm-timers from the quartz/docs/dbTables directory (tables_mysql.sql)
 6. Start the clean version of JBoss EAP, with the datasources and the jbpm-ee-services.war in the deployments folder.
 
-<!--
-###Q2. Issues with marshalling/unmarshalling EJBs. ###
+###Q2. In LDAP User Group Callback Scenario I'm getting: "Error when creating task on task server for work item id 4. Error reported by task server: There are no known Business Administrators, task cannot be created according to WS-HT specification: org.jbpm.services.task.exception.CannotAddTaskException: There are no known Business Administrators, task cannot be created according to WS-HT specification"###
 
 ###A2.###
+Please make sure that there is a LDAP group called **Administrators** and a user called **Administrator** who belongs to the Administrators group. For more information please refer to the [LDAP User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration#ldap-configuration).
+
+###Q3. I encountered issues with marshalling/unmarshalling EJBs. ###
+
+###A3.###
 Please add this to your EJB.
 ```
 static {
     EJBClientContext.getCurrent().registerInterceptor(0, new MapSerializationInterceptor());
 }
 ```
--->
+For more information please refer to [Special Handling for EJBs](https://github.com/redhat-consulting/jbpm-ee/wiki/Users-Guide#43-special-handling-for-ejbs).
