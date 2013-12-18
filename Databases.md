@@ -82,7 +82,7 @@ Install MySQL or another supported database server on your workstation.
 * Create two database schemas for jBPM: jbpm & jbpm-timers
 * Create a database user/schema with administrative privileges 
   * The example configuration use: jbpm with password: jbpm
-  * Examples: https://github.com/redhat-consulting/jbpm-ee/tree/master/jbpm-ee-services/jbpm-ee-services-base/resources
+  * Examples: https://github.com/redhat-consulting/jbpm-ee/tree/master/jbpm-ee-services/resources
 
 * Deploy your datasources and JMS queues to JBoss to tie the jBPM-EE services to the installed database.
   * This is done by copying the the following configurations to your JBoss EAP 6.1 standalone/deployments folder:
