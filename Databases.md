@@ -80,9 +80,9 @@ Several datasources are needed to connect the Application Server (JBoss, Websphe
 
 | Database        | JNDI Location | XA Required   | 
 | --------------- |:-------------:|--------------:|
-| jBPM Main       | java:/jdbc/jbpm-main | X |
-| jBPM Timer      | java:/jdbc/jbpm-timers-xa | X |
-| jBPM Timer Non-XA       | java:/jdbc/jbpm-timers-non-xa |  |
+| jBPM Main       |java:/jdbc/jbpm-main | X |
+| jBPM Timer      |java:/jdbc/jbpm-timers-xa | X |
+| jBPM Timer Non-XA       |java:/jdbc/jbpm-timers-non-xa |  |
 
 
 
