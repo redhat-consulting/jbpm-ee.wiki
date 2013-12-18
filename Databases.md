@@ -65,9 +65,6 @@ Unzip the Quartz download, and find the SQL scripts within the `docs/dbTables` f
 
 
 
-
-
-
 ##Database Permissions##
 The following permissions are needed in both the jBPM and jBPM Timer schemas:
 * Insert
@@ -75,8 +72,17 @@ The following permissions are needed in both the jBPM and jBPM Timer schemas:
 * Delete
 * Query
 
+
+
 ##Application Server Datasource Configuration##
 Several datasources are needed to connect the Application Server (JBoss, Websphere) to the database schemas.
+
+
+| Database        | JNDI Location | XA Required   | 
+| --------------- |:-------------:|--------------:|
+| jBPM Main       | java:/jdbc/jbpm-main | X |
+| jBPM Timer      | java:/jdbc/jbpm-timers-xa | X |
+| jBPM Timer Non-XA       | java:/jdbc/jbpm-timers-non-xa |  |
 
 
 
