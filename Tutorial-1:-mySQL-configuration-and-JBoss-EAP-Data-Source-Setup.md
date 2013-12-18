@@ -28,6 +28,13 @@ test connection to jbpm from command line
 mysql -u jbpm -p jbpm
 mysql -u jbpm -p jbpm-timers
 ```
+
+Download unzip and import the jbpm-ee ddl into jbpm
+[Download jbpm-ee](https://github.com/redhat-consulting/jbpm-ee/archive/1.0.5.zip)
+```
+mysql -u jbpm -p jbpm < jbpm-ee/jbpm-ee-services/resources/database/jbpm-mysql.sql
+```
+
 Download and import quartz ddl into jbpm-timers
 [Download quartz v. 1.8.6](http://quartz-scheduler.org/downloads)
 ```
@@ -83,6 +90,13 @@ Please replace the mysql-connector-java-5.X.XX.jar in the filename with your dri
 * Back-up standalone-full.xml
 ```
 cp standalone/configuration/standalone-full.xml standalone/configuration/standalone-full.xml.bak
+```
+* Set the jbpm-ee database configuration type to mysql via a system property.
+```
+<system-properties>
+    <property name="jbpm.ee.user.group.callback.file.properties" value="/Users/mdanter/redhat/usergroup.properties"/>
+    <property name="jbpm.ee.database.configuration.type" value="MySQL"/>
+</system-properties>
 ```
 
 * Add mysql driver configuration to standalone-full.xml
