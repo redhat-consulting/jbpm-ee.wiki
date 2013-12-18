@@ -1,7 +1,7 @@
 The jBPM-EE project provides a common framework to promote standard interactions with jBPM 6 within an enterprise environment.
 
 * [Users Guide](https://github.com/redhat-consulting/jbpm-ee/wiki/Users-Guide)
-* [Getting Started](https://github.com/redhat-consulting/jbpm-ee/wiki/Getting-Started)
+* [Integration Patterns](https://github.com/redhat-consulting/jbpm-ee/wiki/Integration-Patterns)
   * Synchronous
     * [Embedded Mode](https://github.com/redhat-consulting/jbpm-ee/wiki/Embedded-Mode)
     * [Standalone Modes](https://github.com/redhat-consulting/jbpm-ee/wiki/Standalone-Modes)
