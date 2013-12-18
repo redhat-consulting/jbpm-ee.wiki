@@ -35,6 +35,14 @@ The following Database Types are supported:
 * Postgres
 
 ###Database Setup###
+####Schema Setup####
+Setting up the database schemas requires that you run preconfigured SQL script for your specific Database setup.
+
+
+
+
+####Database Permissions####
+
 
 
 
