@@ -100,7 +100,7 @@ cp standalone/configuration/standalone-full.xml standalone/configuration/standal
 &lt;/system-properties&gt;
 </pre>
 
-* Set the jbpm-ee database configuration type to mysql via a system property.
+* Set the jbpm-ee database configuration type to mysql via a system property. [More Information](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases#server-configuration)
 
 <pre>
 &lt;system-properties&gt;
