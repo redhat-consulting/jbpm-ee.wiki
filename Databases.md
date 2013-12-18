@@ -48,6 +48,7 @@ Setting up the database schemas requires that you run preconfigured SQL script f
 | Postgres | /jbpm-ee-services/resources/database/jbpm-postgres.sql |
 
 ####Database Permissions####
+The following permissions are needed in both the jBPM and jBPM Timer schemas:
 * Insert
 * Update
 * Delete
