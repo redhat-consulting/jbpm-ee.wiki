@@ -21,11 +21,11 @@ The jBPM-EE project provides a common framework to promote standard interactions
 * [Clustering](https://github.com/redhat-consulting/jbpm-ee/wiki/Clustering)
 * [User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration)
 
-####Tutorials####
+#Tutorials#
 * [Tutorial 1: mySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
 * [Tutorial 2: Sample Remote Project from Archetype](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype)
 * [Tutorial 3: Test Using SoapUI](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-3:-Test-Using-SoapUI)
 
-####Other####
+#Other#
 * [Oracle Specific Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/Oracle-Specific-Configuration)
 * [Development FAQ](https://github.com/redhat-consulting/jbpm-ee/wiki/Development-FAQ)
