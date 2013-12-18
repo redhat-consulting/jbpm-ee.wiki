@@ -1,14 +1,14 @@
 In this tutorial you will learn how to create a custom KJAR using the provided jbpm-ee-kjar-archetype and use it in a new remote application that wass created using the jbpm-ee-remote-archetype in [Tutorial 2](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype).
 
-####Prerequisites:####
-Tutorial 1
-Tutorial 2
-Tutorial 3
+##Prerequisites:##
+* [Tutorial 1](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
+* [Tutorial 2](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype)
+* [Tutorial 3](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-3:-Test-Using-SoapUI)
 
 In order to be able to complete this tutorial, please [follow guide to install the jBPM Eclipse Plugin](http://docs.jboss.org/jbpm/v6.0/userguide/jBPMEclipseJBPM.html).
 
 
-####Create KJAR Application Based on Archetype####
+##Create KJAR Application Based on Archetype##
 
 Create an application **kjar-app** created from jbpm-ee-kjar-archetype.
 
@@ -62,7 +62,7 @@ After we’ve modified the KJAR, let's install it into our local maven repositor
 mvn clean install -DskipTests=true
 ```
 
-####Modify the Remote App to Use the New KJAR####
+##Modify the Remote App to Use the New KJAR##
 
 In order to use the new KJAR from our local maven repository, we need to make some changes to the **remote-app**. Namely, we need to modify:
    1. pom.xml
@@ -99,4 +99,4 @@ protected static final KieReleaseId loanTestReleaseId = new KieReleaseId("my.tes
 	protected static final String loadTestProcessId = "testWorkItemProcess.bpmn2";
 ```
 
-At this point we should compile and deploy the Remote Application, and test our new KJAR..
+We are ready to compile and deploy the Remote Application to test our new KJAR.
