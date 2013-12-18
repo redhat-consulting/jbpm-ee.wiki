@@ -59,7 +59,7 @@ drools.workDefinitions=WorkDefinitions.wid
 
 After we’ve modified the KJAR, let's install it into our local maven repository.
 ```
-mvn clean install -DskipTests
+mvn clean install -DskipTests=true
 ```
 
 ####Modify the Remote App to Use the New KJAR####
