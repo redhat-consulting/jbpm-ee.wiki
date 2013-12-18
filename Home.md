@@ -13,6 +13,7 @@ The jBPM-EE project provides a common framework to promote standard interactions
 * [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
 * [Work Item Handlers](https://github.com/redhat-consulting/jbpm-ee/wiki/Work-Item-Handlers)
 * [Client Dependencies](https://github.com/redhat-consulting/jbpm-ee/wiki/Client-Dependencies)
+* [Clustering](https://github.com/redhat-consulting/jbpm-ee/wiki/Clustering)
 
 ####Tutorials####
 * [Tutorial 1: mySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
