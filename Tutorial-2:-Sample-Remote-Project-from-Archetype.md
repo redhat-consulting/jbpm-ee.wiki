@@ -16,7 +16,7 @@ $ cd jbpm-ee-1.0.0
 $ mvn clean install -DskipTests=true 
 ```
 This will build all the necessary artifacts and archetypes and the end of the process shows the outcome of the build similar to 
-```
+```text
 [INFO] JBPM EE Parent POM ................................ SUCCESS [0.180s]
 [INFO] jbpm-ee-client .................................... SUCCESS [0.006s]
 [INFO] jbpm-ee-client-common ............................. SUCCESS [2.774s]
@@ -42,10 +42,10 @@ This will build all the necessary artifacts and archetypes and the end of the pr
 ```
 
 For the remote project we need to deploy 3 datasource XML files and 1 artifact:
-* jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-base/resources/jbpm-ee-ds.xml
-* jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-base/resources/jbpm-ee-jms.xml
-* jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-base/resources/jbpm-ee-timer-ds.xml
-* jbpm-ee-1.0.0/jbpm-ee-services/jbpm-ee-services-mysql/target/jbpm-ee-services.war
+* jbpm-ee-1.0.0/jbpm-ee-services/resources/jbpm-ee-ds.xml
+* jbpm-ee-1.0.0/jbpm-ee-services/resources/jbpm-ee-jms.xml
+* jbpm-ee-1.0.0/jbpm-ee-services/resources/jbpm-ee-timer-ds.xml
+* jbpm-ee-1.0.0/jbpm-ee-services/target/jbpm-ee-services.war
 
 Please copy the files to the standalone/deployments directory to register the datasources and deploy the framework.
 
@@ -54,8 +54,7 @@ Please copy the files to the standalone/deployments directory to register the da
 The following section guides you through creating a custom project that provides the default structure and dependencies for creating a new application that conforms to the collocated and remote standalone modes. We accomplish this project templating by using Maven Archetypes. Read [Maven Archetype](http://maven.apache.org/guides/introduction/introduction-to-archetypes.html)
 
 * If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
-    * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
-      * jbpm-ee-services/jbpm-ee-services-mysql
+    * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just set the right database in JBoss EAP's system properties.
     * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing 
 
     ```
