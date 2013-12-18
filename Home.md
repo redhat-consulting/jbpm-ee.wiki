@@ -18,6 +18,7 @@ The jBPM-EE project provides a common framework to promote standard interactions
 
 #Platform Administration#
 * [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
+  * * [Oracle Specific Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/Oracle-Specific-Configuration)
 * [Clustering](https://github.com/redhat-consulting/jbpm-ee/wiki/Clustering)
 * [User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration)
 
@@ -27,5 +28,4 @@ The jBPM-EE project provides a common framework to promote standard interactions
 * [Tutorial 3: Test Using SoapUI](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-3:-Test-Using-SoapUI)
 
 #Other#
-* [Oracle Specific Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/Oracle-Specific-Configuration)
 * [Development FAQ](https://github.com/redhat-consulting/jbpm-ee/wiki/Development-FAQ)
