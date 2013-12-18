@@ -1,5 +1,6 @@
 The jBPM-EE project provides a common framework to promote standard interactions with jBPM 6 within an enterprise environment.
 
+#Development Considerations#
 * [Users Guide](https://github.com/redhat-consulting/jbpm-ee/wiki/Users-Guide)
 * [Integration Patterns](https://github.com/redhat-consulting/jbpm-ee/wiki/Integration-Patterns)
   * Synchronous
@@ -14,6 +15,11 @@ The jBPM-EE project provides a common framework to promote standard interactions
 * [Work Item Handlers](https://github.com/redhat-consulting/jbpm-ee/wiki/Work-Item-Handlers)
 * [Client Dependencies](https://github.com/redhat-consulting/jbpm-ee/wiki/Client-Dependencies)
 * [Clustering](https://github.com/redhat-consulting/jbpm-ee/wiki/Clustering)
+
+#Platform Administration#
+* [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
+* [Work Item Handlers](https://github.com/redhat-consulting/jbpm-ee/wiki/Work-Item-Handlers)
+
 
 ####Tutorials####
 * [Tutorial 1: mySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
