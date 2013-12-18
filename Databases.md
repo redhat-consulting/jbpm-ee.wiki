@@ -89,6 +89,7 @@ Several datasources are needed to connect the Application Server (JBoss, Websphe
 
 Install MySQL or another supported database server on your workstation.
 
+##Database Setup Checklist##
 * Create two database schemas for jBPM: jbpm & jbpm-timers
 * Create a database user/schema with administrative privileges 
   * The example configuration use: jbpm with password: jbpm
