@@ -1,5 +1,7 @@
 To find out more about how to register Work Item Handlers, please take a look at the [JBPM EE Kjar Sample]( https://github.com/redhat-consulting/jbpm-ee/tree/master/jbpm-ee-samples/jbpm-ee-kjar-sample)
 
+
+##Registering Work Item Handlers##
 The jBPM-EE project loads the Work Item Handler from a file [WorkDefinitions.wid] in the KJar's META-INF directory.  The file needs to register all Work Item Handlers leveraged by the workflow.
 * [Sample WorkDefinitions.wid](https://github.com/redhat-consulting/jbpm-ee/tree/master/jbpm-ee-samples/jbpm-ee-kjar-sample/src/main/resources/META-INF/WorkDefinitions.wid)
 ```
