@@ -7,9 +7,18 @@ The following databases provide 2 phase commit support: Oracle (10G, 11G), DB2 (
 
 ```
 <system-properties>
-        <property name="jbpm.ee.database.configuration.type" value="MySQL" />
+        <property name="jbpm.ee.database.configuration.type" value="[DATABASE_TYPE]" />
 </system-properties>
 ```
+
+The following Database Types are supported:
+* Oracle
+* DB2
+* Postgres
+* MySQL
+* SQLServer
+
+
 
 
 Install MySQL or another supported database server on your workstation.
