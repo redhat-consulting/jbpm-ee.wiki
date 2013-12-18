@@ -18,8 +18,8 @@ The jBPM-EE project provides a common framework to promote standard interactions
 
 #Platform Administration#
 * [Databases](https://github.com/redhat-consulting/jbpm-ee/wiki/Databases)
-* [Work Item Handlers](https://github.com/redhat-consulting/jbpm-ee/wiki/Work-Item-Handlers)
-
+* [Clustering](https://github.com/redhat-consulting/jbpm-ee/wiki/Clustering)
+* [User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration)
 
 ####Tutorials####
 * [Tutorial 1: mySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
