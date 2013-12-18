@@ -33,7 +33,7 @@ Download and import quartz ddl into jbpm-timers
 ```
 mysql -u jbpm -p jbpm-timers < quartz/docs/dbTables/tables_mysql_innodb.sql
 ```
-If you completed all the tasks so for, you should have a mysql user 'jbpm' with password 'jbpm' and two databases, jbpm, and `jbpm-timers`, and the jbpm user will have administrative access to the two databases. The last statement imports the database objects that quartz needs to work properly.
+If you completed all the tasks so far, you should have a mysql user 'jbpm' with password 'jbpm' and two databases, jbpm, and `jbpm-timers`, and the jbpm user will have administrative access to the two databases. The last statement imports the database objects that quartz needs to work properly.
 
 To undo these changes execute the following SQL statements as the mysql root user:
 ```sql
