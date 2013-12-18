@@ -1,4 +1,4 @@
-Discussion of transaction scope between REST, SOAP, JMS, and EJB.
+The following sections discuss transactional considerations when integrating an application with jBPM-EE via REST, SOAP, JMS, and EJB services.
 
 ## Distributed Transactions with Local and Remote EJBs
 The following diagram describes that when using the EJB interfaces (Local and Remote), the JTA transaction started by your application will be assumed and continued by jBPM.  jBPM will participate in that transaction.  If jBPM encounters an exception, the calling transaction will be rolled back.  If the application encounters an exception after calling jBPM, the jBPM transaction will subsequently be rolled back.
