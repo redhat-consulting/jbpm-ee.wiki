@@ -91,7 +91,7 @@ Please replace the mysql-connector-java-5.X.XX.jar in the filename with your dri
 ```
 cp standalone/configuration/standalone-full.xml standalone/configuration/standalone-full.xml.bak
 ```
-* Set the jbpm-ee User Group Callback properties to file based User Group Callback via a system property. Please change the path to your user group callback properties file. There is a sample of this file in jbpm-ee/jbpm-ee-services/resources/
+* Set the jbpm-ee User Group Callback properties to file based User Group Callback via a system property. Please change the path to your user group callback properties file. There is a sample of this file in jbpm-ee/jbpm-ee-services/resources/. [More Information](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration)
 
 <pre>
 &lt;system-properties&gt;
