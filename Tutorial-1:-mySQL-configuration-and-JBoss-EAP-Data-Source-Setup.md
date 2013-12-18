@@ -105,7 +105,7 @@ cp standalone/configuration/standalone-full.xml standalone/configuration/standal
 <pre>
 &lt;system-properties&gt;
     &lt;property name="jbpm.ee.user.group.callback.file.properties" value="/Users/mdanter/redhat/usergroup.properties"/&gt;
-    <b>&lt;property name="jbpm.ee.database.configuration.type" value="MySQL"/&gt;</b>
+    <b>&lt;property name="jbpm.ee.database.configuration.type" value="MySQL"/&gt;</b> &lt;!-- case insensitive --&gt;
 &lt;/system-properties&gt;
 </pre>
 * Add mysql driver configuration to standalone-full.xml
