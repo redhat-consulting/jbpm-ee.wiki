@@ -34,29 +34,69 @@ kjar-app
             └── <b>testWorkItemProcess.bpmn2</b>
 </pre>
 
-Once we are finished with modifications to the kjar-app
+Once we are finished with modifications to the kjar-app we need to tell maven to compile and install the new KJAR artifact into the local maven repository.
 
 
-Modify the wid file and deisgnate your work item handler class
-the class has to implement WorkItemHandler
-drools.rulebase.conf should have only one entry in it which points to the location of the *.wid file… show the file
+Modify the **WorkDefinitions.wid** file and designate your work item handler class, the class has to implement the WorkItemHandler interface. The file **drools.rulebase.conf** should have only one entry in it which points to the location of the WorkDefinitions.wid file.
 
-after you’re happy with the kjar, install it into your local maven repository (mvn install)
+**drools.rulebase.conf**
+```text
+drools.workDefinitions=WorkDefinitions.wid
+```
 
+**WorkDefinitions.wid**
+```text
+[
+  [
+    "name" : "Custom Handler",
+    "displayName" : "Custom Handler",
+    "defaultHandler" : "my.test.TestHandler",
+    "dependencies" : [
+    ]
+  ]
+]
+```
 
-Elaborate on the project created with remote archetype
-this is already familiar from tutorial 3.
+After we’ve modified the KJAR, let's install it into our local maven repository.
+```
+mvn clean install -DskipTests
+```
 
+####Modify the Remote App to Use the New KJAR####
 
-What are the mods necessary to use the newly created remote artifact?
+In order to use the new KJAR from our local maven repository, we need to make some changes to the **remote-app**. Namely, we need to modify:
+   1. pom.xml
+   2. BaseTest.java
+   3. BaseEJBTest.java
 
-BaseTest:34-39
+**pom.xml**
+The project object model descriptor file needs to have it's dependencies updated. We need to replace the jbpm-ee-kjar-sample** dependency with the newly create KJAR artifact. Thus for this example the following dependency is the replacement:
+```xml
+<dependency>
+    <groupId>my.test</groupId>
+    <artifactId>kjar-app</artifactId>
+    <version>1.0-SNAPSHOT</version>
+</dependency>
+```
 
+The the import declaration of the LoanOrder class needs to reflect the newly created KJAR's package in both BaseTest.java, and BaseEJBTest.java.
+
+**BaseTest.java** lines 34-39 need to be altered to refelect the new KJAR's groupId, artifactId, and version. 
+```java
 protected static final KieReleaseId taskTestReleaseId = new KieReleaseId("org.jbpm.jbpm-ee", "jbpm-ee-kjar-sample", "1.0.0-SNAPSHOT");
-
 protected static final String taskTestProcessId = "testTaskProcess.bpmn2";
 
-
 protected static final KieReleaseId loanTestReleaseId = new KieReleaseId("org.jbpm.jbpm-ee", "jbpm-ee-kjar-sample", "1.0.0-SNAPSHOT");
-
 protected static final String loanTestProcessId = "testWorkItemProcess.bpmn2";
+```
+
+After the change the lines should look similar to:
+```java
+protected static final KieReleaseId taskTestReleaseId = new KieReleaseId("my.test", "kjar-app", "1.0-SNAPSHOT");
+protected static final String taskTestProcessId = "testTaskProcess.bpmn2";
+	
+protected static final KieReleaseId loanTestReleaseId = new KieReleaseId("my.test", "kjar-app", "1.0-SNAPSHOT");
+	protected static final String loadTestProcessId = "testWorkItemProcess.bpmn2";
+```
+
+At this point we should compile and deploy the Remote Application, and test our new KJAR..
