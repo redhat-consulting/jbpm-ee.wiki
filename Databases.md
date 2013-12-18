@@ -53,6 +53,18 @@ Setting up the jBPM database schemas requires that you run preconfigured SQL scr
 First, download Quartz 1.8.x.
 * [Quartz v 1.8.6](http://quartz-scheduler.org/downloads)
 
+Unzip the Quartz download, and find the SQL scripts within the `docs/dbTables` folder.
+
+| Database        | SQL File |
+| ------------- |:-------------:|
+| Oracle | tables_oracle.sql |
+| DB2 | tables_db2_v8.sql |
+| SQLServer | tables_sqlServer.sql |
+| MySQL | tables_mysql_innodb.sql |
+| Postgres | tables_postgres.sql |
+
+
+
 
 
 
