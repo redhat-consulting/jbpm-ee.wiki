@@ -75,6 +75,10 @@ The following permissions are needed in both the jBPM and jBPM Timer schemas:
 * Delete
 * Query
 
+##Application Server Datasource Configuration##
+Several datasources are needed to connect the Application Server (JBoss, Websphere) to the database schemas.
+
+
 
 
 Install MySQL or another supported database server on your workstation.
