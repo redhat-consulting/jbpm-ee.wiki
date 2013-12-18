@@ -12,7 +12,7 @@ In order to be able to complete this tutorial, please [follow guide to install t
 
 Create an application **kjar-app** created from jbpm-ee-kjar-archetype.
 
-Let's study the layout of the **kjar-app** in order to modify and deploy our own. We'll have to modify the files that are in bold.
+Let's study the layout of the **kjar-app** in order to modify and deploy our own. We'll have to modify the files that are in **bold**.
 
 <pre>
 kjar-app
@@ -56,6 +56,8 @@ drools.workDefinitions=WorkDefinitions.wid
   ]
 ]
 ```
+
+Open **testWorkItemProcess.bpmn2** and add a newly created __Custom Work Item Handler__ using the BPMN2 Process Editor.
 
 After we’ve modified the KJAR, let's install it into our local maven repository.
 ```
