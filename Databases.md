@@ -40,6 +40,7 @@ jBPM-EE requires two database schemas: one to support the main jBPM functionalit
 
 #####jBPM Main Schema####
 Setting up the jBPM database schemas requires that you run preconfigured SQL script for your specific Database setup, linked below:
+
 | Database        | SQL File |
 | ------------- |:-------------:|
 | Oracle | [jbpm-oracle.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-oracle.sql) |
