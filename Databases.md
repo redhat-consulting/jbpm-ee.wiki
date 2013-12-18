@@ -35,7 +35,6 @@ The following Database Types are supported:
 * Postgres
 
 ##Database Setup##
-###Schema Setup###
 jBPM-EE requires two database schemas: one to support the main jBPM functionality, and one to support persistent timers.  
 
 #####jBPM Main Schema####
@@ -48,6 +47,14 @@ Setting up the jBPM database schemas requires that you run preconfigured SQL scr
 | SQLServer | [jbpm-mssql.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-mssql.sql) |
 | MySQL | [jbpm-mysql.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-mysql.sql) |
 | Postgres | [jbpm-postgres.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-postgres.sql) |
+
+
+#####jBPM Timer Schema####
+First, download Quartz 1.8.x.
+* [Quartz v 1.8.6](http://quartz-scheduler.org/downloads)
+
+
+
 
 ###Database Permissions###
 The following permissions are needed in both the jBPM and jBPM Timer schemas:
