@@ -14,9 +14,10 @@ The following databases provide 2 phase commit support: Oracle (10G, 11G), DB2 (
 The following Database Types are supported:
 * Oracle
 * DB2
+* SQLServer
 * Postgres
 * MySQL
-* SQLServer
+
 
 
 
