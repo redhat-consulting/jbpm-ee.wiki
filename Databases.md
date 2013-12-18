@@ -16,7 +16,8 @@ To switch database configurations, simply set the system property: `jbpm.ee.data
 ```
 <system-properties>
         <property name="jbpm.ee.database.configuration.type" value="[DATABASE_TYPE]" />
-<!--
+
+<!-- EXAMPLES: Select One: 
         <property name="jbpm.ee.database.configuration.type" value="Oracle" />
         <property name="jbpm.ee.database.configuration.type" value="DB2" />
         <property name="jbpm.ee.database.configuration.type" value="SQLServer" />
@@ -30,8 +31,8 @@ The following Database Types are supported:
 * Oracle
 * DB2
 * SQLServer
-* Postgres
 * MySQL
+* Postgres
 
 ###Database Setup###
 
