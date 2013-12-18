@@ -5,8 +5,8 @@ In order to participate in Container Managed Transactions, the database must sup
 The following databases provide 2 phase commit support: 
 * Oracle (10G, 11G)
 * DB2 (v7.x) 
-* MySQL InnoDB (5.5+)
 * MS SQL Server (2007+)
+* MySQL InnoDB (5.5+)
 * Postgres
 
 ###Server Configuration###
