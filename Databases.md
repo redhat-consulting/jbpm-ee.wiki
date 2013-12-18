@@ -85,14 +85,14 @@ Several datasources are needed to connect the Application Server (JBoss, Websphe
 | jBPM Timer Non-XA       |java:/jdbc/jbpm-timers-non-xa |  |
 
 
-
-
-Install MySQL or another supported database server on your workstation.
-
 ##Database Setup Checklist##
 * Create two database schemas for jBPM: jbpm & jbpm-timers
-* Create a database user/schema with administrative privileges 
+* Run the jBPM Main SQL file to create jBPM tables
+* Run the Quartz Timers SQL file to create the jBPM Timer tables
+* Create users for the database schemas
   * The example configuration use: jbpm with password: jbpm
+
+* Create datasources that correspond to each schema
   * Examples: https://github.com/redhat-consulting/jbpm-ee/tree/master/jbpm-ee-services/resources
 
 * Deploy your datasources and JMS queues to JBoss to tie the jBPM-EE services to the installed database.
@@ -100,6 +100,9 @@ Install MySQL or another supported database server on your workstation.
     * jbpm-ee-ds.xml
     * jbpm-ee-jms.xml
     * jbpm-ee-timer-ds.xml
+
+
+
 
 * For **Oracle DB** specific instructions please take a look at [Oracle Specific Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/Oracle-Specific-Configuration)
 
