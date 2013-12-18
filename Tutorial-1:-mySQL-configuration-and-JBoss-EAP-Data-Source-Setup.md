@@ -1,7 +1,7 @@
 [Watch the video](https://www.youtube.com/watch?v=39ynC8Zgkq4)
 
 ##Prerequisites##
-* [mySQL](http://dev.mysql.com/downloads/)
+* [MySQL](http://dev.mysql.com/downloads/)
 * [mysql-connector-java-5.X.XX.jar](http://dev.mysql.com/downloads/connector/j/)
 * [Quartz v 1.8.6](http://quartz-scheduler.org/downloads)
 * Jboss EAP 6 from the Application Platform section of the [Customer Portal](https://access.redhat.com/home)
