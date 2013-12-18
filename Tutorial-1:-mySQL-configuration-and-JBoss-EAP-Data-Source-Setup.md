@@ -92,19 +92,21 @@ Please replace the mysql-connector-java-5.X.XX.jar in the filename with your dri
 cp standalone/configuration/standalone-full.xml standalone/configuration/standalone-full.xml.bak
 ```
 * Set the jbpm-ee User Group Callback properties to file based User Group Callback via a system property. Please change the path to your user group callback properties file. There is a sample of this file in jbpm-ee/jbpm-ee-services/resources/
+
 <pre>
-<system-properties>
-    <b><property name="jbpm.ee.user.group.callback.file.properties" value="/path/to/usergroup.properties"/></b>
-    <property name="jbpm.ee.database.configuration.type" value="MySQL"/>
-</system-properties>
+&lt;system-properties&gt;
+    <b>&lt;property name="jbpm.ee.user.group.callback.file.properties" value="/Users/mdanter/redhat/usergroup.properties"/&gt;</b>
+    &lt;property name="jbpm.ee.database.configuration.type" value="MySQL"/&gt;
+&lt;/system-properties&gt;
 </pre>
 
 * Set the jbpm-ee database configuration type to mysql via a system property.
+
 <pre>
-<system-properties>
-    <property name="jbpm.ee.user.group.callback.file.properties" value="/Users/mdanter/redhat/usergroup.properties"/>
-    <b><property name="jbpm.ee.database.configuration.type" value="MySQL"/></b>
-</system-properties>
+&lt;system-properties&gt;
+    &lt;property name="jbpm.ee.user.group.callback.file.properties" value="/Users/mdanter/redhat/usergroup.properties"/&gt;
+    <b>&lt;property name="jbpm.ee.database.configuration.type" value="MySQL"/&gt;</b>
+&lt;/system-properties&gt;
 </pre>
 * Add mysql driver configuration to standalone-full.xml
 ```
