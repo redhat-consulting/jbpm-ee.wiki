@@ -39,10 +39,11 @@ The following Database Types are supported:
 Setting up the database schemas requires that you run preconfigured SQL script for your specific Database setup.
 
 
-
-
 ####Database Permissions####
-
+* Insert
+* Update
+* Delete
+* Query
 
 
 
