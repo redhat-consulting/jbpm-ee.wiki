@@ -44,8 +44,8 @@ Setting up the database schemas requires that you run preconfigured SQL script f
 | Oracle | [jbpm-oracle.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-oracle.sql) |
 | DB2 | [jbpm-db2.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-db2.sql) |
 | SQLServer | [jbpm-mssql.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-mssql.sql) |
-| MySQL | /jbpm-ee-services/resources/database/jbpm-mysql.sql |
-| Postgres | /jbpm-ee-services/resources/database/jbpm-postgres.sql |
+| MySQL | [jbpm-mysql.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-mysql.sql) |
+| Postgres | [jbpm-postgres.sql](https://github.com/redhat-consulting/jbpm-ee/blob/master/jbpm-ee-services/resources/database/jbpm-postgres.sql) |
 
 ###Database Permissions###
 The following permissions are needed in both the jBPM and jBPM Timer schemas:
