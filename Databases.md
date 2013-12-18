@@ -2,7 +2,10 @@ jBPM leverages several sub-systems to work properly: two databases (jBPM Quartz 
 
 In order to participate in Container Managed Transactions, the database must support two phase commits.  This ensures that the writes / commits from one resource (say JMS) and another resources (like the Quartz Timers) are coordinated.  If one write fails, all writes / commits roll back.  If all succeed, the commit succeeds.
 
-The following databases provide 2 phase commit support: Oracle (10G, 11G), DB2 (v7.x), MySQL (5.5+), and MS SQL Server (2007+), Postgres.  To switch database configurations, simply set the system property: `jbpm.ee.database.configuration.type`, shown below.
+The following databases provide 2 phase commit support: Oracle (10G, 11G), DB2 (v7.x), MySQL (5.5+), and MS SQL Server (2007+), Postgres.  
+
+###Server Configuration###
+To switch database configurations, simply set the system property: `jbpm.ee.database.configuration.type`, shown below.
 
 
 ```
@@ -18,7 +21,7 @@ The following Database Types are supported:
 * Postgres
 * MySQL
 
-
+###Database Setup###
 
 
 
