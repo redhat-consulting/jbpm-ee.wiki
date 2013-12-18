@@ -36,8 +36,10 @@ The following Database Types are supported:
 
 ##Database Setup##
 ###Schema Setup###
-Setting up the database schemas requires that you run preconfigured SQL script for your specific Database setup.
 
+jBPM-EE requires two database schemas: one to support the main jBPM functionality, and one to support persistent timers.  
+
+Setting up the jBPM database schemas requires that you run preconfigured SQL script for your specific Database setup, linked below:
 
 | Database        | SQL File |
 | ------------- |:-------------:|
