@@ -70,7 +70,7 @@ The following permissions are needed in both the jBPM and jBPM Timer schemas:
 * Insert
 * Update
 * Delete
-* Query
+* Select
 
 
 
