@@ -9,7 +9,7 @@ The following databases are supported by jBPM-EE:
 * MySQL InnoDB (5.5+)
 * Postgres
 
-###Server Configuration###
+##Server Configuration##
 To switch database configurations, simply set the system property: `jbpm.ee.database.configuration.type`, shown below.
 
 
@@ -34,8 +34,8 @@ The following Database Types are supported:
 * MySQL
 * Postgres
 
-###Database Setup###
-####Schema Setup####
+##Database Setup##
+###Schema Setup###
 Setting up the database schemas requires that you run preconfigured SQL script for your specific Database setup.
 
 
@@ -47,7 +47,7 @@ Setting up the database schemas requires that you run preconfigured SQL script f
 | MySQL | /jbpm-ee-services/resources/database/jbpm-mysql.sql |
 | Postgres | /jbpm-ee-services/resources/database/jbpm-postgres.sql |
 
-####Database Permissions####
+###Database Permissions###
 The following permissions are needed in both the jBPM and jBPM Timer schemas:
 * Insert
 * Update
