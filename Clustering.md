@@ -1,5 +1,5 @@
 TODO:
-[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/cluster/cluster1.png|height=300px|align=center]]
+[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/cluster/cluster1.png|height=210px|align=center]]
 * Clustering
   * JMS Configuration
   * Database Diagram
