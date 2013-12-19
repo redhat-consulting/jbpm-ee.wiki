@@ -144,12 +144,12 @@ jBPM-EE expects authentication to occur within the calling application.  The jBP
 ####5.1 Datasource####
 
 jBPM-EE uses only JPA entities and is database agnostic. An example datasource may be found under in
-jbpm-ee-services-base/resources/jbpm-ee-ds.xml. jBPM-EE, at time of writing, expects three (3) datasources to be available with the JNDI names `java:/jdbc/jbpm-main`,`java:/jdbc/jbpm-timers-xa`, and `java:/jdbc/jbpm-timers-non-xa`.
+jbpm-ee-services/resources/jbpm-ee-ds.xml. jBPM-EE, at time of writing, expects three (3) datasources to be available with the JNDI names `java:/jdbc/jbpm-main`,`java:/jdbc/jbpm-timers-xa`, and `java:/jdbc/jbpm-timers-non-xa`.
 
 For coordinated transaction support, Red Hat recommends the datasource be configured as an XA datasource. Instructions may be found in the [EAP Administration and Configuration Guide](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-XA_Datasources.html).
 
 ####5.2 JMS Queue####
 
-jBPM-EE, likewise, is JMS Queue agnostic. An example JMS configuration may be found under jbpm-ee-services-base/resources/jbpm-ee-jms.xml. jBPM-EE, at the time of writing, expects the queues to be available with the JNDI names `jms/JBPMCommandRequestQueue` as a JMS Queue and `jms/JBPMCommandResponseQueue` as a JMS Topic.
+jBPM-EE, likewise, is JMS Queue agnostic. An example JMS configuration may be found under jbpm-ee-services/resources/jbpm-ee-jms.xml. jBPM-EE, at the time of writing, expects the queues to be available with the JNDI names `jms/JBPMCommandRequestQueue` as a JMS Queue and `jms/JBPMCommandResponseQueue` as a JMS Topic.
 
 Instructions may be found in the [EAP Administration and Configuration Guide](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-Configuration.html).
