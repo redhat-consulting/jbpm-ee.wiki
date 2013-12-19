@@ -61,8 +61,7 @@ RuleService ruleService = SoapClientFactory.getRuleService(RULE_SERVICE_URL);
 The following section guides you through creating a custom project that provides the default structure and dependencies for creating a new application that conforms to the collocated and remote standalone modes. We accomplish this project templating by using Maven Archetypes. Read [Maven Archetype](http://maven.apache.org/guides/introduction/introduction-to-archetypes.html)
 
 * If you are running "collocated" or "remote", you will install the jBPM-EE services to your JBoss EAP instance as a WAR file.
-    * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just grab the appropriate preconfigured WAR: 
-      * jbpm-ee-services/jbpm-ee-services-mysql
+    * jBPM-EE Services are already setup for Oracle, MySQL, DB2, Postgres, and MS SQL Server.  Just edit the database configuration system property.
     * Create a project based on a the maven archetype **jbpm-ee-remote-archetype**, by typing 
 
     ```
