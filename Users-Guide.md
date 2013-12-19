@@ -20,7 +20,7 @@ The jBPM-EE Project is split up into a number of sub-projects:
 
 **jbpm-ee-samples** - Sample projects demonstrating the functionality that is offered by jBPM-EE
 
-**jbpm-ee-archatypes** – Template projects for interacting with the jbpm-ee-services
+**jbpm-ee-archetypes** – Template projects for interacting with the jbpm-ee-services
 
 'test' projects – Used in testing jbpm-ee, can be ignored
 
