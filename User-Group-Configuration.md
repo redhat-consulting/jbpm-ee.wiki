@@ -14,7 +14,7 @@ For more information on system properties please refer to [the documentation](ht
 </system-properties>
 ```
 
-Please note that the value of the `jbpm.ee.user.group.callback.ldap.properties` property must point to an existing properties file. A sample of the properties file is located in `/jbpm-ee-services-base/resources/jbpm.user.info.properties`.
+Please note that the value of the `jbpm.ee.user.group.callback.ldap.properties` property must point to an existing properties file. A sample of the properties file is located in `/jbpm-ee-services/resources/jbpm.user.info.properties`.
 
 The contents of this file should conform to the **Section 13.2.5.1.1. User information retrieved from LDAP server* of the [Human Tasks Documentation](http://docs.jboss.org/jbpm/v5.3/userguide/ch.human-tasks.html#d0e5297).
 
@@ -42,7 +42,7 @@ ldap.user.roles.filter = cn=*
 ldap.entity.id.dn=true
 ```
 
-There is also a sample LDIF file included with the name of `/jbpm-ee-services-base/resources/jbpm.ee.export.ldif` to demonstrate the basic structure of your LDAP Directory Server DIT.  Please note that there must be an LDAP group with name **Administrators** along with an **Administrator** user belonging to that group.
+There is also a sample LDIF file included with the name of `/jbpm-ee-services/resources/jbpm.ee.export.ldif` to demonstrate the basic structure of your LDAP Directory Server DIT.  Please note that there must be an LDAP group with name **Administrators** along with an **Administrator** user belonging to that group.
 
 ###File Based Configuration###
 In file based configuration, jBPM-EE uses a properties file to define users and their associated groups. This can be used during development to simplify testing, it is not meant for a production environment. 
@@ -57,7 +57,7 @@ For more information on system properties please refer to [the documentation](ht
 </system-properties>
 ```
 
-Please note that the value of the `jbpm.ee.user.group.callback.file.properties` property must point to an existing properties file. A sample of the properties file is located in `/jbpm-ee-services-base/resources/usergroup.properties`. The contents of the file are shown below.
+Please note that the value of the `jbpm.ee.user.group.callback.file.properties` property must point to an existing properties file. A sample of the properties file is located in `/jbpm-ee-services/resources/usergroup.properties`. The contents of the file are shown below.
 
 ```
 abaxter=admin,user
