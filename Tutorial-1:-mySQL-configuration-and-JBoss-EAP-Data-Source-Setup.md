@@ -119,13 +119,6 @@ Add the following XML snippet under the &lt;subsystem xmlns="urn:jboss:domain:da
 </driver>
 ```
 
-* Enable netty as a global module for java:ee:1.1
-Add the following XML snippet under the &lt;subsystem xmlns="urn:jboss:domain:ee:1.1"&gt; tag if it does not exist
-```
-<global-modules>
-    <module name="org.jboss.netty" slot="main"/>
-</global-modules>
-
 ```
 * Start the server
 ```
