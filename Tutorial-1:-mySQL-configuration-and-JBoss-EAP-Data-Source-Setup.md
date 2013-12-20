@@ -5,7 +5,7 @@
 * [mysql-connector-java-5.X.XX.jar](http://dev.mysql.com/downloads/connector/j/)
 * [Quartz v 1.8.6](http://quartz-scheduler.org/downloads)
 * Jboss EAP 6 from the Application Platform section of the [Customer Portal](https://access.redhat.com/home)
-* [jbpm-ee](https://github.com/redhat-consulting/jbpm-ee/archive/1.0.5.zip)
+* [jbpm-ee](https://github.com/redhat-consulting/jbpm-ee/archive/1.0.6.zip)
 
 ###mySQL Configuration###
 Log in to mysql as the  root user, and execute the statements below.
