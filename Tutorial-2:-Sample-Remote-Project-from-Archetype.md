@@ -1,4 +1,4 @@
-[Watch the Video](http://www.youtube.com/watch?v=ibfZAdXCzcE)
+[Watch the Video](http://www.youtube.com/watch?v=C0qSy3WrmcQ)
 
 The jbpm-ee project comes with preconfigured sample projects, that can be deployed to the configured application server. This tutorial will guide you through deploying datasources, the database specific jbpm-ee-services.war, and the remote client sample into JBoss EAP 6.
 
