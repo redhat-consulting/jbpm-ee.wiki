@@ -104,7 +104,7 @@ Several datasources are needed to connect the Application Server (JBoss, Websphe
 
 
 
-* For **Oracle DB** specific instructions please take a look at [Oracle Specific Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/Oracle-Specific-Configuration)
+* For **Oracle DB** specific instructions please take a look at [Oracle DB Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/Oracle-DB-Configuration)
 
 * For all other supported database types, please refer to
     * [JBoss EAP 6.1 Datasource Configuration](https://access.redhat.com/site/documentation/en-US/JBoss_Enterprise_Application_Platform/6.1/html/Administration_and_Configuration_Guide/sect-Datasource_Configuration.html)
