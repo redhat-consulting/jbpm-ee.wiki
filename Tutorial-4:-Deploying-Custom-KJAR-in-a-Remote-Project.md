@@ -45,7 +45,7 @@ drools.workDefinitions=WorkDefinitions.wid
 ```
 
 **WorkDefinitions.wid**
-```text
+```json
 [
   [
     "name" : "Custom Handler",
