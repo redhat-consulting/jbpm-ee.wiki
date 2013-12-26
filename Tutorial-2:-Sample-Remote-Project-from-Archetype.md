@@ -42,10 +42,10 @@ This will build all the necessary artifacts and archetypes and the end of the pr
 ```
 
 For the remote project we need to deploy 3 datasource XML files and 1 artifact:
-* jbpm-ee-1.0.0/jbpm-ee-services/resources/jbpm-ee-ds.xml
-* jbpm-ee-1.0.0/jbpm-ee-services/resources/jbpm-ee-jms.xml
-* jbpm-ee-1.0.0/jbpm-ee-services/resources/jbpm-ee-timer-ds.xml
-* jbpm-ee-1.0.0/jbpm-ee-services/target/jbpm-ee-services.war
+* jbpm-ee-1.X.X/jbpm-ee-services/resources/jbpm-ee-ds.xml
+* jbpm-ee-1.X.X/jbpm-ee-services/resources/jbpm-ee-jms.xml
+* jbpm-ee-1.X.X/jbpm-ee-services/resources/jbpm-ee-timer-ds.xml
+* jbpm-ee-1.X.X/jbpm-ee-services/target/jbpm-ee-services.war
 
 Please copy the files to the standalone/deployments directory to register the datasources and deploy the framework.
 
