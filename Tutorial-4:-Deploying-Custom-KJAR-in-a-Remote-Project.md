@@ -1,3 +1,5 @@
+[Watch the Video](http://youtu.be/pbgY-jc9_fM)
+
 In this tutorial you will learn how to create a custom KJAR using the provided jbpm-ee-kjar-archetype and use it in a new remote application that wass created using the jbpm-ee-remote-archetype in [Tutorial 2](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype).
 
 ##Prerequisites:##
