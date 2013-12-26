@@ -45,7 +45,7 @@ drools.workDefinitions=WorkDefinitions.wid
 ```
 
 **WorkDefinitions.wid**
-```json
+```text
 [
   [
     "name" : "Custom Handler",
@@ -57,9 +57,32 @@ drools.workDefinitions=WorkDefinitions.wid
 ]
 ```
 
-Open **testWorkItemProcess.bpmn2** and add a newly created __Custom Work Item Handler__ using the BPMN2 Process Editor.
+Let's duplicate the my.test.Testhandler class, name it my.test.MyHandler, and register it in WorkDefinitions.wid.  When we are finished, it should look similar to:
 
-After we’ve modified the KJAR, let's install it into our local maven repository.
+edited **WorkDefinitions.wid**
+```text
+[
+  [
+    "name" : "Custom Handler",
+    "displayName" : "Custom Handler",
+    "defaultHandler" : "my.test.TestHandler",
+    "dependencies" : [
+    ]
+  ],
+  [
+    "name" : "My Handler",
+    "displayName" : "My Handler",
+    "defaultHandler" : "my.test.MyHandler",
+    "dependencies" : [
+    ]
+  ]
+]
+```
+
+Open **testWorkItemProcess.bpmn2** and add a newly created __My Handler__ using the BPMN2 Process Editor.
+
+After you've modified the KJAR, let's install it into the local maven repository. Navigate to the root of the KJAR project and issue:
+
 ```
 mvn clean install -DskipTests=true
 ```
