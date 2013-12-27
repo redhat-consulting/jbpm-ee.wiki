@@ -41,7 +41,7 @@ This will build all the necessary artifacts and archetypes and the end of the pr
 [INFO] ------------------------------------------------------------------------
 ```
 
-For the remote project we need to deploy 3 datasource XML files and 1 artifact:
+For the remote project we need to deploy 3 data sources XML files and 1 artifact:
 * jbpm-ee-1.X.X/jbpm-ee-services/resources/jbpm-ee-ds.xml
 * jbpm-ee-1.X.X/jbpm-ee-services/resources/jbpm-ee-jms.xml
 * jbpm-ee-1.X.X/jbpm-ee-services/resources/jbpm-ee-timer-ds.xml
@@ -65,7 +65,7 @@ The following section guides you through creating a custom project that provides
     -DarchetypeGroupId=org.jbpm.jbpm-ee \
     ```
     
-    or in JBoss Developer Studio/Eclipse, select **File** -> **New** -> **Project...** -> **Maven Project** and follow the screenshots
+    or in JBoss Developer Studio/Eclipse, select **File** -> **New** -> **Project...** -> **Maven Project** and follow the screen shots
 	
 	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/remote/1_new_mvn_project.png|height=400px|align=center]]
 	

@@ -1,5 +1,5 @@
 ###What is a Work Item Handler?###
-A Work Item Handler is a piece of code that is executed within your workflow. To leverage a Work Item Handler within your workflow, the first step is to implement the `org.kie.runtime.instance.WorkItemHandler` interface within the KJar project. 
+A Work Item Handler is a piece of code that is executed within your workflow. To leverage a Work Item Handler within your workflow, the first step is to implement the `org.kie.runtime.instance.WorkItemHandler` interface within the Kjar project. 
 
 ###How to Use Work Item Handlers in a Workflow###
 Once you have created the Work Item Handler, to leverage it with your workflow, the Work Item Handler needs to be registered to the `WorkDefinitions.wid` located in the KJar's `/src/main/resources/META-INF/` folder.

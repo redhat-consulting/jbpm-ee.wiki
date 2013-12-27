@@ -9,7 +9,7 @@ jBPM-EE can also be collocated within the same Java EE Application Server, but n
   * This ensures that the jBPM-EE services are executed within a transaction.
   * As long as your application starts and leverages JTA transactions, the jBPM-EE Services will coordinate their transactions with your existing JTA transaction.
 * Leveraging embedded mode allows the developers to easily inject the jBPM-EE services as Local EJBs by leveraging the `@EJB` and `@Inject` annotations.
-  * Because these are remote EJBs, JNDI lookups are required within the `@EJB` annotation.
+  * Because these are remote EJBs, JNDI look-ups are required within the `@EJB` annotation.
 ```java
 @EJB(lookup = "java:global/jbpm-ee-services/AsyncCommandExecutorBean!org.jbpm.ee.services.ejb.remote.AsyncCommandExecutorRemote")
 private AsyncCommandExecutorRemote asyncCommandExecutorService;

@@ -41,14 +41,14 @@ To begin, please install and configure a database.
     -DarchetypeGroupId=org.jbpm.jbpm-ee \
     -DdbType=mysql
     ```
-	or in JBoss Developer Studio/Eclipse, select **File** -> **New** -> **Project...** -> **Maven Project** and follow the screenshots
+	or in JBoss Developer Studio/Eclipse, select **File** -> **New** -> **Project...** -> **Maven Project** and follow the screen-shots
 	
 	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/1_new_mvn_project.png|height=400px|align=center]]
 	
 	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/2_use_default_wkspace.png|height=400px|align=center]]
 	
 	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/3_chck_snpsht_jbpm_ee_embedded.png|height=400px|align=center]]
-        Please check the "Include snapshot archetypes" checkbox, then filter on jbpm-ee-embedded-archetype
+        Please check the "Include snapshot archetypes" check-box, then filter on jbpm-ee-embedded-archetype
 	
 	[[https://github.com/redhat-consulting/jbpm-ee/wiki/images/embedded/4_customize_finish.png|height=400px|align=center]]
 	

@@ -4,7 +4,7 @@ Timers in jBPM are handled via Quartz.  When a process moves to a Timer node, th
 ### Timers Scheduling
 The Workflow Processes move to a Timer node.  At that point, a reference to the process and timer execution settings are persisted via the Quartz service to the Quartz database and in parallel the process is removed from memory and the process state (including variables) are persisted to the jBPM database.  
 
-By defaut, jBPM-EE is configured to: 
+By default, jBPM-EE is configured to: 
 * Coordinates the jBPM Process / jBPM Quartz writes to a single transaction
 
 [[https://github.com/redhat-consulting/jbpm-ee/wiki/images/timers/timers-scheduling.png|height=350px|align=center]]
@@ -26,8 +26,8 @@ By default, jBPM-EE is configured to:
 
 
 ### Frequently Asked Questions
-* How does jBPM provide failover of Timer jobs?
-  * jBPM leverages Quartz, which has persisted job failover out of the box.
+* How does jBPM provide fail-over of Timer jobs?
+  * jBPM leverages Quartz, which has persisted job fail-over out of the box.
 * How does jBPM provide load balancing of Timer jobs?
   * jBPM leverages Quartz, which automatically load balances jobs out of the box.
   * If a process is started on Cluster Node 1 and moves to a timer node, the process is persisted, and the timer job is passed to Quartz.  Quartz may execute that timer job on any of the Cluster Nodes when the job is ready to fire.
@@ -38,7 +38,7 @@ By default, jBPM-EE is configured to:
   * `org.quartz.jobStore.class = org.quartz.impl.jdbcjobstore.JobStoreCMT`
 * jBPM-EE is preconfigured to leverage 25 execution threads for the Quartz jobs
   * `org.quartz.threadPool.threadCount = 25`
-* jBPM-EE requires two datasources be provided for Quartz: an XA and non-XA datasource, registered to:
+* jBPM-EE requires two datasources be provided for Quartz: an XA and non-XA Datasource, registered to:
   * XA JNDI: java:/jdbc/jbpm-timers-xa
      * `org.quartz.dataSource.jbpmDS.jndiURL=java:/jdbc/jbpm-timers-xa`
   * Non-XA JNDI: java:/jdbc/jbpm-timers-non-xa

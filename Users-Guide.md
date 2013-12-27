@@ -94,7 +94,7 @@ jBPM-EE expects the kjar to be accessible via Maven, locally or remotely. 
 
 There are cases where Java object definitions might only exist in deployed kjars. To ensure the kjar is loaded prior to deserializing these Java objects, all interfaces lazy load parameters. EJBs require a client side interceptor to enable this behavior.
 
-The application, on startup will need to register the interceptor with JBoss using the following code:
+The application, on start-up will need to register the interceptor with JBoss using the following code:
 ```
 static{
     EJBClientContext.getCurrent().registerInterceptor(0, new MapSerializationInterceptor());

@@ -7,7 +7,7 @@
 * Jboss EAP 6 from the Application Platform section of the [Customer Portal](https://access.redhat.com/home)
 * [jbpm-ee](https://github.com/redhat-consulting/jbpm-ee/releases/latest)
 
-###mySQL Configuration###
+###MySQL Configuration###
 Log in to mysql as the  root user, and execute the statements below.
 ```sql
 -- create jbpm user with password jbpm
@@ -86,7 +86,7 @@ Make sure the file has the following content
   </dependencies>
 </module>
 ```
-Please replace the mysql-connector-java-5.X.XX.jar in the filename with your driver version.
+Please replace the mysql-connector-java-5.X.XX.jar in the file name with your driver version.
 * Back-up standalone-full.xml
 ```
 cp standalone/configuration/standalone-full.xml standalone/configuration/standalone-full.xml.bak

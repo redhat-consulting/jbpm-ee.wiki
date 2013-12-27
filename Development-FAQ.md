@@ -1,5 +1,5 @@
 ###Q1. How to resolve "Exception: java.lang.IllegalArgumentException: number of transferred bytes cannot be negative"###
-If you encounter the exception below during startup:
+If you encounter the exception below during start-up:
 
 <pre>
 INFO  [org.jbpm.ee.services.ejb.startup.RuntimeManagerBean] (ServerService Thread Pool -- 66) <b>Rehydrating runtime manager for: com.your.group:yourArtifactId:yourVersion</b>

@@ -23,7 +23,7 @@ The jBPM-EE project provides a common framework to promote standard interactions
 * [User Group Configuration](https://github.com/redhat-consulting/jbpm-ee/wiki/User-Group-Configuration)
 
 #Tutorials#
-* [Tutorial 1: mySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
+* [Tutorial 1: MySQL configuration and JBoss EAP Data Source Setup](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-1:-mySQL-configuration-and-JBoss-EAP-Data-Source-Setup)
 * [Tutorial 2: Sample Remote Project from Archetype](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-2:-Sample-Remote-Project-from-Archetype)
 * [Tutorial 3: Test Using SoapUI](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-3:-Test-Using-SoapUI)
 * [Tutorial 4: Deploying Custom KJAR in a Remote Project](https://github.com/redhat-consulting/jbpm-ee/wiki/Tutorial-4:-Deploying-Custom-KJAR-in-a-Remote-Project)
