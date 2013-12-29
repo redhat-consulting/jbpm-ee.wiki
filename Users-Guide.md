@@ -96,6 +96,8 @@ There are cases where Java object definitions might only exist in deployed kjars
 
 The application, on start-up will need to register the interceptor with JBoss using the following code:
 ```
+import org.jbpm.ee.services.ejb.interceptors.SerializationInterceptor;
+...
 static{
     EJBClientContext.getCurrent().registerInterceptor(0, new SerializationInterceptor());
 }
