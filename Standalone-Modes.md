@@ -30,7 +30,7 @@ private WorkItemServiceRemote workItemService;
 private RuleServiceRemote ruleServiceRemote;
 ```
 
-Note: Make sure to setup EJB Serialization Handling.  See [EJB Serialization Handling](https://github.com/redhat-consulting/jbpm-ee/wiki/Users-Guide#43-special-handling-for-ejbs) for more information.
+**Note:** Make sure to setup EJB Serialization Handling.  See [EJB Serialization Handling](https://github.com/redhat-consulting/jbpm-ee/wiki/Users-Guide#43-special-handling-for-ejbs) for more information.
 
 ### Remote-Standalone Mode
 jBPM-EE also supports remote execution between **separate servers**.  Just like embedded and collocated, this model shares the same Java APIs!  There are several communication protocols that can be used when leveraging this approach: REST, SOAP, or Remote EJB.  This mode may be used when an application needs to scale it's tiers independently.  Need to scale up jBPM?  Deploy more JBoss EAP nodes with jBPM-EE services deployed.  Need to scale the Custom Application?  Add more JBoss EAP nodes to the Custom Application cluster. 
