@@ -10,6 +10,7 @@ jBPM-EE can also be collocated within the same Java EE Application Server, but n
   * As long as your application starts and leverages JTA transactions, the jBPM-EE Services will coordinate their transactions with your existing JTA transaction.
 * Leveraging standalone mode allows the developers to easily inject the jBPM-EE services as Local EJBs by leveraging the `@EJB` and `@Inject` annotations.
   * Because these are remote EJBs, JNDI look-ups are required within the `@EJB` annotation.
+
 ```java
 @EJB(lookup = "java:global/jbpm-ee-services/AsyncCommandExecutorBean!org.jbpm.ee.services.ejb.remote.AsyncCommandExecutorRemote")
 private AsyncCommandExecutorRemote asyncCommandExecutorService;
@@ -44,6 +45,7 @@ jBPM-EE also supports remote execution between **separate servers**.  Just like 
 * SOAP and Rest [do not support distributed transactions](http://en.wikipedia.org/wiki/Distributed_transaction), while Remote EJBs do.  Therefore, if you need your application to participate in the same transaction as the workflow you are interacting with, it is recommended to use the Remote EJB interface.
 * Calling the jBPM-EE services from Java, but still want to use REST or SOAP?  
   * No problem! jBPM-EE provides Java clients that communicate over these protocols.  
+
 ```java
 //REST
 ProcessService processService = RestClientFactory.getProcessService(REST_URL);
