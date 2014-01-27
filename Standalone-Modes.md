@@ -58,7 +58,7 @@ WorkItemService workItemService = SoapClientFactory.getWorkItemService(WORK_ITEM
 RuleService ruleService = SoapClientFactory.getRuleService(RULE_SERVICE_URL);
 ```
 
-###Create a Project with Standalone Maven Archetype###
+###Create a Project with Remote Maven Archetype###
 
 The following section guides you through creating a custom project that provides the default structure and dependencies for creating a new application that conforms to the collocated and remote standalone modes. We accomplish this project templating by using Maven Archetypes. Read [Maven Archetype](http://maven.apache.org/guides/introduction/introduction-to-archetypes.html)
 
