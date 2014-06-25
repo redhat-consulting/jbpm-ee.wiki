@@ -108,3 +108,13 @@ ERROR [org.apache.catalina.core.ContainerBase.[jboss.web].[default-host].[your a
 	at java.lang.Thread.run(Thread.java:744) [rt.jar:1.7.0_45]
 	at org.jboss.threads.JBossThread.run(JBossThread.java:122)
 </pre>
+
+###Q5. I encountered Exception with root cause Caused by: java.lang.NoClassDefFoundError: org/jboss/netty/channel/SimpleChannelUpstreamHandler###
+
+###A5.###
+Please add the configuration to <subsystem xmlns="urn:jboss:domain:ee:1.1">
+```
+<global-modules>
+    <module name="org.jboss.netty" slot="main"/>
+</global-modules>
+```
