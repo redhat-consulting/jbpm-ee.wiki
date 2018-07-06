@@ -1,3 +1,10 @@
+DEPRECATED -- This has moved to core functionality in BPMS 6.1+.
+
+Please see the latest at:
+https://www.redhat.com/en/technologies/jboss-middleware/process-automation-manager
+
+================
+
 The jBPM-EE project provides a common framework to promote standard interactions with jBPM 6 within an enterprise environment.
 
 #Development Considerations#
